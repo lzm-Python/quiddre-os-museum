@@ -4,13 +4,13 @@
 
 ## 下载 Windows 安装版
 
-不用装 Node，直接下安装包：**https://github.com/lzm-Python/os-museum/releases/latest**
+不用装 Node，直接下安装包：**https://github.com/lzm-Python/quiddre-os-museum/releases/latest**
 
 安装包名 `os-museum-<版本>-win-setup.exe`（1.0.0 为 81.6 MB）。每个 Release 正文里都写了对应的 SHA-256，下完可以核对一下。
 
 ## 网页版（不用装，打开就逛）
 
-**https://lzm-python.github.io/os-museum/**
+**https://lzm-python.github.io/quiddre-os-museum/**
 
 纯静态站点，GitHub Pages 免费托管，`docs/` 就是站点根。改完 `src/` 里的代码后跑一句 `pwsh -File tools/build-web.ps1` 重新生成 `docs/`，提交就自动发布。
 
@@ -37,6 +37,7 @@ npm start
 - 手机系统：刘海屏外壳，桌面图标网格 + 底部 Dock，点图标进入应用页，左上角返回。
 - 诺基亚：直板机外壳 + 实体键盘，屏幕内是九宫格菜单与软键。
 - 终端系统（MS-DOS、CP/M 等）：屏幕就是命令行，可直接敲 `dir`、`cls`、`ver`、`help`。
+- 小游戏：Windows 3.1 / 95 / 98 / XP 的桌面与开始菜单里有「扫雷」「纸牌」「画图」。扫雷是 9×9 十雷、首点必安全、右键插旗；纸牌是可通关的 Klondike（点牌选中，再点目标堆，双击直接送上家）；画图有 16 色、三档笔宽、橡皮和清空。3.1 没有开始菜单，从「程序管理器 → 游戏」组里打开。
 
 ## 目录结构
 
@@ -61,14 +62,15 @@ os-museum/
 ├─ docs/                   网页版构建产物（GitHub Pages 用它发布，勿手改）
 └─ tools/
    ├─ gen-manifest.js      改了展品数据之后重新生成素材清单
+   ├─ gen-wallpapers.js    给缺壁纸的展品按年代模板生成 SVG 底图
    ├─ build-web.ps1        重新生成 docs/ 网页版
    └─ serve-web.js         本地起静态服务预览网页版
 ```
 
 ## 素材规则
 
-- 壁纸一律用该系统**真实的**默认壁纸或官方截图，代码里不提供纯色 / 渐变当替身。
-- 唯一的例外是数据里带 `solid` 底色的系统（Windows 1.x / 2.x / 3.x、NT 4.0、95、98）：它们当年桌面本来就是纯色，仓库内置了同色 SVG（`assets/wallpapers/<id>.svg`），不用另找壁纸图。
+- 壁纸以该系统真实的默认壁纸为准；仓库里暂缺图的机器，用 `tools/gen-wallpapers.js` 按年代气质程序生成 SVG 示意底图（点阵、Aero 斜光、Metro 色块、Bloom 柔光、Aqua 光带等模板），这类底图是**复刻示意**，不是厂商原图，界面上不冒充真实截图。
+- 数据里带 `solid` 底色的系统（Windows 1.x / 2.x、NT 4.0、95、98、3.x）：它们当年桌面本来就是纯色，直接保留纯色，不另配图。
 - 缺少图片时，界面会显示「缺失素材」并写出期望路径，不会伪装成真实壁纸。
 - 所有引用都是相对路径（`assets/wallpapers/winxp_bliss.jpg`），没有任何外部链接。
 - 素材清单不入库，需要时跑 `node tools/gen-manifest.js` 在本地生成（它同时更新 `assets/manifest.json`）。

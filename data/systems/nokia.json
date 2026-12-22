@@ -1,1 +1,182 @@
-[{"id":"n3310","name":"Nokia 3310","version":"S30","vendor":"Nokia","vendorId":"nokia","year":2000,"hall":"nokia","shell":"nokia","screenType":"nokia","wallpaper":"assets/wallpapers/n3310.jpg","skin":{"chrome":"s40","bar":"nokia","menu":"symbian","accent":"#4a6d3a","font":"'Nokia Sans',sans-serif"},"note":"全球卖了 1.26 亿台，摔不坏、待机一周、内置贪吃蛇。它定义了手机这个词二十年。"},{"id":"s40","name":"Series 40","version":"5th Edition","vendor":"Nokia","vendorId":"nokia","year":2005,"hall":"nokia","shell":"nokia","screenType":"nokia","wallpaper":"assets/wallpapers/s40.jpg","skin":{"chrome":"s40","bar":"nokia","menu":"symbian","accent":"#5b8f2c","font":"'Nokia Sans',sans-serif"},"note":"不是智能机，但卖了几亿台。贪吃蛇、彩铃、短信时代，一代人的第一部手机就是它。"},{"id":"s60v2","name":"Symbian S60","version":"2nd Edition","vendor":"Nokia","vendorId":"nokia","year":2004,"hall":"nokia","shell":"nokia","screenType":"nokia","wallpaper":"assets/wallpapers/s60v2.jpg","skin":{"chrome":"symbian","bar":"nokia","menu":"symbian","accent":"#2f6fbe","font":"'Nokia Sans',sans-serif"},"note":"S60 第二版，N70、N72 那一代。塞班开始有真正的应用生态，也是诺基亚最赚钱的几年。"},{"id":"s60","name":"Symbian S60","version":"3rd Edition","vendor":"Nokia","vendorId":"nokia","year":2006,"hall":"nokia","shell":"nokia","screenType":"nokia","wallpaper":"assets/wallpapers/s60.jpg","skin":{"chrome":"symbian","bar":"nokia","menu":"symbian","accent":"#2f6fbe","font":"'Nokia Sans','Agenda',sans-serif"},"note":"九宫格图标、左右软键、摇杆。塞班曾经占智能手机七成市场，诺基亚却在它身上输掉了下一个十年。"},{"id":"symbian3","name":"Symbian^3","version":"1.0","vendor":"Nokia","vendorId":"nokia","year":2010,"hall":"nokia","shell":"nokia","screenType":"phone","wallpaper":"assets/wallpapers/symbian3.jpg","skin":{"chrome":"symbian3","bar":"phone","menu":"symbian","accent":"#2f6fbe","font":"'Nokia Sans',sans-serif"},"note":"N8 上那套三屏滑动桌面、电容触屏、多点触控。塞班最后一次努力，已经晚了三年。"},{"id":"belle","name":"Symbian Belle","version":"1.0","vendor":"Nokia","vendorId":"nokia","year":2011,"hall":"nokia","shell":"nokia","screenType":"phone","wallpaper":"assets/wallpapers/belle.jpg","skin":{"chrome":"symbian3","bar":"phone","menu":"symbian","accent":"#2f6fbe","font":"'Nokia Sans',sans-serif"},"note":"塞班的临终整容：自由摆放的小组件、下拉通知、更现代的字形。做完就被宣布放弃。"},{"id":"maemo5","name":"Maemo","version":"5","vendor":"Nokia","vendorId":"nokia","year":2009,"hall":"nokia","shell":"nokia","screenType":"phone","wallpaper":"assets/wallpapers/maemo5.jpg","skin":{"chrome":"maemo","bar":"phone","menu":"maemo","accent":"#00a0b0","font":"'Nokia Sans','Noto Sans SC',sans-serif"},"note":"N900 上真正的 Linux 手机：能开终端、能装 deb 包、能跑 Firefox。极客的梦想机，销量惨败。"},{"id":"meego","name":"MeeGo","version":"1.2 Harmattan","vendor":"Nokia","vendorId":"nokia","year":2011,"hall":"nokia","shell":"nokia","screenType":"phone","wallpaper":"assets/wallpapers/meego.jpg","skin":{"chrome":"meego","bar":"phone","menu":"meego","accent":"#00a0b0","font":"'Nokia Pure','Noto Sans SC',sans-serif"},"note":"N9 上那台全手势、无按键的手机，被 Elop 一句话放弃。被认为最好用却最短命的手机系统。"},{"id":"asha","name":"Nokia Asha","version":"501","vendor":"Nokia","vendorId":"nokia","year":2013,"hall":"nokia","shell":"nokia","screenType":"phone","wallpaper":"assets/wallpapers/asha.jpg","skin":{"chrome":"asha","bar":"phone","menu":"asha","accent":"#e2001a","font":"'Nokia Sans',sans-serif"},"note":"全触屏的功能机，单核、2.8 寸、卖 99 美元。它是诺基亚给发展中国家的最后一张牌。"}]
+[
+  {
+    "id": "n3310",
+    "name": "Nokia 3310",
+    "version": "S30",
+    "vendor": "Nokia",
+    "vendorId": "nokia",
+    "year": 2000,
+    "hall": "nokia",
+    "shell": "nokia",
+    "screenType": "nokia",
+    "wallpaper": "assets/wallpapers/n3310.svg",
+    "skin": {
+      "chrome": "s40",
+      "bar": "nokia",
+      "menu": "symbian",
+      "accent": "#4a6d3a",
+      "font": "'Nokia Sans',sans-serif"
+    },
+    "note": "全球卖了 1.26 亿台，摔不坏、待机一周、内置贪吃蛇。它定义了手机这个词二十年。"
+  },
+  {
+    "id": "s40",
+    "name": "Series 40",
+    "version": "5th Edition",
+    "vendor": "Nokia",
+    "vendorId": "nokia",
+    "year": 2005,
+    "hall": "nokia",
+    "shell": "nokia",
+    "screenType": "nokia",
+    "wallpaper": "assets/wallpapers/s40.svg",
+    "skin": {
+      "chrome": "s40",
+      "bar": "nokia",
+      "menu": "symbian",
+      "accent": "#5b8f2c",
+      "font": "'Nokia Sans',sans-serif"
+    },
+    "note": "不是智能机，但卖了几亿台。贪吃蛇、彩铃、短信时代，一代人的第一部手机就是它。"
+  },
+  {
+    "id": "s60v2",
+    "name": "Symbian S60",
+    "version": "2nd Edition",
+    "vendor": "Nokia",
+    "vendorId": "nokia",
+    "year": 2004,
+    "hall": "nokia",
+    "shell": "nokia",
+    "screenType": "nokia",
+    "wallpaper": "assets/wallpapers/s60v2.svg",
+    "skin": {
+      "chrome": "symbian",
+      "bar": "nokia",
+      "menu": "symbian",
+      "accent": "#2f6fbe",
+      "font": "'Nokia Sans',sans-serif"
+    },
+    "note": "S60 第二版，N70、N72 那一代。塞班开始有真正的应用生态，也是诺基亚最赚钱的几年。"
+  },
+  {
+    "id": "s60",
+    "name": "Symbian S60",
+    "version": "3rd Edition",
+    "vendor": "Nokia",
+    "vendorId": "nokia",
+    "year": 2006,
+    "hall": "nokia",
+    "shell": "nokia",
+    "screenType": "nokia",
+    "wallpaper": "assets/wallpapers/s60.svg",
+    "skin": {
+      "chrome": "symbian",
+      "bar": "nokia",
+      "menu": "symbian",
+      "accent": "#2f6fbe",
+      "font": "'Nokia Sans','Agenda',sans-serif"
+    },
+    "note": "九宫格图标、左右软键、摇杆。塞班曾经占智能手机七成市场，诺基亚却在它身上输掉了下一个十年。"
+  },
+  {
+    "id": "symbian3",
+    "name": "Symbian^3",
+    "version": "1.0",
+    "vendor": "Nokia",
+    "vendorId": "nokia",
+    "year": 2010,
+    "hall": "nokia",
+    "shell": "nokia",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/symbian3.svg",
+    "skin": {
+      "chrome": "symbian3",
+      "bar": "phone",
+      "menu": "symbian",
+      "accent": "#2f6fbe",
+      "font": "'Nokia Sans',sans-serif"
+    },
+    "note": "N8 上那套三屏滑动桌面、电容触屏、多点触控。塞班最后一次努力，已经晚了三年。"
+  },
+  {
+    "id": "belle",
+    "name": "Symbian Belle",
+    "version": "1.0",
+    "vendor": "Nokia",
+    "vendorId": "nokia",
+    "year": 2011,
+    "hall": "nokia",
+    "shell": "nokia",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/belle.svg",
+    "skin": {
+      "chrome": "symbian3",
+      "bar": "phone",
+      "menu": "symbian",
+      "accent": "#2f6fbe",
+      "font": "'Nokia Sans',sans-serif"
+    },
+    "note": "塞班的临终整容：自由摆放的小组件、下拉通知、更现代的字形。做完就被宣布放弃。"
+  },
+  {
+    "id": "maemo5",
+    "name": "Maemo",
+    "version": "5",
+    "vendor": "Nokia",
+    "vendorId": "nokia",
+    "year": 2009,
+    "hall": "nokia",
+    "shell": "nokia",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/maemo5.svg",
+    "skin": {
+      "chrome": "maemo",
+      "bar": "phone",
+      "menu": "maemo",
+      "accent": "#00a0b0",
+      "font": "'Nokia Sans','Noto Sans SC',sans-serif"
+    },
+    "note": "N900 上真正的 Linux 手机：能开终端、能装 deb 包、能跑 Firefox。极客的梦想机，销量惨败。"
+  },
+  {
+    "id": "meego",
+    "name": "MeeGo",
+    "version": "1.2 Harmattan",
+    "vendor": "Nokia",
+    "vendorId": "nokia",
+    "year": 2011,
+    "hall": "nokia",
+    "shell": "nokia",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/meego.svg",
+    "skin": {
+      "chrome": "meego",
+      "bar": "phone",
+      "menu": "meego",
+      "accent": "#00a0b0",
+      "font": "'Nokia Pure','Noto Sans SC',sans-serif"
+    },
+    "note": "N9 上那台全手势、无按键的手机，被 Elop 一句话放弃。被认为最好用却最短命的手机系统。"
+  },
+  {
+    "id": "asha",
+    "name": "Nokia Asha",
+    "version": "501",
+    "vendor": "Nokia",
+    "vendorId": "nokia",
+    "year": 2013,
+    "hall": "nokia",
+    "shell": "nokia",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/asha.svg",
+    "skin": {
+      "chrome": "asha",
+      "bar": "phone",
+      "menu": "asha",
+      "accent": "#e2001a",
+      "font": "'Nokia Sans',sans-serif"
+    },
+    "note": "全触屏的功能机，单核、2.8 寸、卖 99 美元。它是诺基亚给发展中国家的最后一张牌。"
+  }
+]

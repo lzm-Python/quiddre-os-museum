@@ -1,1 +1,189 @@
-[{"id":"miuiv5","name":"MIUI","version":"V5","vendor":"Xiaomi","vendorId":"xiaomi","year":2013,"hall":"custom","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/miuiv5.jpg","skin":{"chrome":"miui","bar":"phone","menu":"miui","accent":"#ff6900","font":"'MiSans','Noto Sans SC',sans-serif"},"note":"为发烧而生的那一代。圆角图标、通知栏开关、主题商店，MIUI 从此成了国产 ROM 的模板。"},{"id":"miui9","name":"MIUI","version":"9","vendor":"Xiaomi","vendorId":"xiaomi","year":2017,"hall":"custom","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/miui9.jpg","skin":{"chrome":"miui","bar":"phone","menu":"miui","accent":"#ff6900","font":"'MiSans','Noto Sans SC',sans-serif"},"note":"快如闪电。负一屏、传送门、照片搜索，小米开始用系统功能而不是硬件参数做卖点。"},{"id":"miui","name":"MIUI","version":"12","vendor":"Xiaomi","vendorId":"xiaomi","year":2020,"hall":"custom","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/miui.jpg","skin":{"chrome":"miui","bar":"phone","menu":"miui","accent":"#ff6900","font":"'MiSans','Noto Sans SC',sans-serif","material":true},"note":"刷机时代的神，MIUI 是所有国产 ROM 的老师。当年每周五更新养出了一整代玩机人。"},{"id":"hyperos","name":"HyperOS","version":"1.0","vendor":"Xiaomi","vendorId":"xiaomi","year":2023,"hall":"custom","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/hyperos.jpg","skin":{"chrome":"hyperos","bar":"phone","menu":"hyperos","accent":"#ff6900","font":"'MiSans','Noto Sans SC',sans-serif","material":true},"note":"小米把 MIUI 推倒重做，喊出人车家全生态。一套系统要同时管手机、车机、电视和家电。"},{"id":"hyperos2","name":"HyperOS","version":"2.0","vendor":"Xiaomi","vendorId":"xiaomi","year":2024,"hall":"custom","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/hyperos2.jpg","skin":{"chrome":"hyperos","bar":"phone","menu":"hyperos","accent":"#ff6900","font":"'MiSans VF','Noto Sans SC',sans-serif","material":true},"note":"自研内核与跨端框架彻底落地，锁屏、动效、AI 全都接进来。小米系统开始讲自己的架构故事。"},{"id":"oneui1","name":"One UI","version":"1.0","vendor":"Samsung","vendorId":"samsung","year":2019,"hall":"custom","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/oneui1.jpg","skin":{"chrome":"oneui","bar":"phone","menu":"oneui","accent":"#1a73e8","font":"OneUI,'Noto Sans SC',sans-serif","material":true},"note":"三星把设置项全部下移、把标题压到上半屏，只为单手好按。这是大屏手机最聪明的一次重构。"},{"id":"oneui","name":"One UI","version":"6","vendor":"Samsung","vendorId":"samsung","year":2023,"hall":"custom","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/oneui.jpg","skin":{"chrome":"oneui","bar":"phone","menu":"oneui","accent":"#3a7dff","font":"OneUI,'Noto Sans SC',sans-serif","material":true},"note":"变化最小但完成度最高的一代。侧屏、DeX、Good Lock，三星把定制玩成了一套体系。"},{"id":"coloros13","name":"ColorOS","version":"13","vendor":"OPPO","vendorId":"oppo","year":2022,"hall":"custom","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/coloros13.jpg","skin":{"chrome":"coloros","bar":"phone","menu":"coloros","accent":"#00a86b","font":"OPPOSans,'Noto Sans SC',sans-serif","material":true},"note":"绿厂的设计一直是国产 ROM 里最克制的，动效和字体做得比同期更细。"},{"id":"coloros15","name":"ColorOS","version":"15","vendor":"OPPO","vendorId":"oppo","year":2024,"hall":"custom","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/coloros15.jpg","skin":{"chrome":"coloros","bar":"phone","menu":"coloros","accent":"#00a86b","font":"OPPOSans,'Noto Sans SC',sans-serif","material":true},"note":"流体云、AI 消除、跨端互传。国产 ROM 的竞争从界面转向了端侧 AI。"}]
+[
+  {
+    "id": "miuiv5",
+    "name": "MIUI",
+    "version": "V5",
+    "vendor": "Xiaomi",
+    "vendorId": "xiaomi",
+    "year": 2013,
+    "hall": "custom",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/miuiv5.svg",
+    "skin": {
+      "chrome": "miui",
+      "bar": "phone",
+      "menu": "miui",
+      "accent": "#ff6900",
+      "font": "'MiSans','Noto Sans SC',sans-serif"
+    },
+    "note": "为发烧而生的那一代。圆角图标、通知栏开关、主题商店，MIUI 从此成了国产 ROM 的模板。"
+  },
+  {
+    "id": "miui9",
+    "name": "MIUI",
+    "version": "9",
+    "vendor": "Xiaomi",
+    "vendorId": "xiaomi",
+    "year": 2017,
+    "hall": "custom",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/miui9.svg",
+    "skin": {
+      "chrome": "miui",
+      "bar": "phone",
+      "menu": "miui",
+      "accent": "#ff6900",
+      "font": "'MiSans','Noto Sans SC',sans-serif"
+    },
+    "note": "快如闪电。负一屏、传送门、照片搜索，小米开始用系统功能而不是硬件参数做卖点。"
+  },
+  {
+    "id": "miui",
+    "name": "MIUI",
+    "version": "12",
+    "vendor": "Xiaomi",
+    "vendorId": "xiaomi",
+    "year": 2020,
+    "hall": "custom",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/miui.svg",
+    "skin": {
+      "chrome": "miui",
+      "bar": "phone",
+      "menu": "miui",
+      "accent": "#ff6900",
+      "font": "'MiSans','Noto Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "刷机时代的神，MIUI 是所有国产 ROM 的老师。当年每周五更新养出了一整代玩机人。"
+  },
+  {
+    "id": "hyperos",
+    "name": "HyperOS",
+    "version": "1.0",
+    "vendor": "Xiaomi",
+    "vendorId": "xiaomi",
+    "year": 2023,
+    "hall": "custom",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/hyperos.svg",
+    "skin": {
+      "chrome": "hyperos",
+      "bar": "phone",
+      "menu": "hyperos",
+      "accent": "#ff6900",
+      "font": "'MiSans','Noto Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "小米把 MIUI 推倒重做，喊出人车家全生态。一套系统要同时管手机、车机、电视和家电。"
+  },
+  {
+    "id": "hyperos2",
+    "name": "HyperOS",
+    "version": "2.0",
+    "vendor": "Xiaomi",
+    "vendorId": "xiaomi",
+    "year": 2024,
+    "hall": "custom",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/hyperos2.svg",
+    "skin": {
+      "chrome": "hyperos",
+      "bar": "phone",
+      "menu": "hyperos",
+      "accent": "#ff6900",
+      "font": "'MiSans VF','Noto Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "自研内核与跨端框架彻底落地，锁屏、动效、AI 全都接进来。小米系统开始讲自己的架构故事。"
+  },
+  {
+    "id": "oneui1",
+    "name": "One UI",
+    "version": "1.0",
+    "vendor": "Samsung",
+    "vendorId": "samsung",
+    "year": 2019,
+    "hall": "custom",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/oneui1.svg",
+    "skin": {
+      "chrome": "oneui",
+      "bar": "phone",
+      "menu": "oneui",
+      "accent": "#1a73e8",
+      "font": "OneUI,'Noto Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "三星把设置项全部下移、把标题压到上半屏，只为单手好按。这是大屏手机最聪明的一次重构。"
+  },
+  {
+    "id": "oneui",
+    "name": "One UI",
+    "version": "6",
+    "vendor": "Samsung",
+    "vendorId": "samsung",
+    "year": 2023,
+    "hall": "custom",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/oneui.svg",
+    "skin": {
+      "chrome": "oneui",
+      "bar": "phone",
+      "menu": "oneui",
+      "accent": "#3a7dff",
+      "font": "OneUI,'Noto Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "变化最小但完成度最高的一代。侧屏、DeX、Good Lock，三星把定制玩成了一套体系。"
+  },
+  {
+    "id": "coloros13",
+    "name": "ColorOS",
+    "version": "13",
+    "vendor": "OPPO",
+    "vendorId": "oppo",
+    "year": 2022,
+    "hall": "custom",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/coloros13.svg",
+    "skin": {
+      "chrome": "coloros",
+      "bar": "phone",
+      "menu": "coloros",
+      "accent": "#00a86b",
+      "font": "OPPOSans,'Noto Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "绿厂的设计一直是国产 ROM 里最克制的，动效和字体做得比同期更细。"
+  },
+  {
+    "id": "coloros15",
+    "name": "ColorOS",
+    "version": "15",
+    "vendor": "OPPO",
+    "vendorId": "oppo",
+    "year": 2024,
+    "hall": "custom",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/coloros15.svg",
+    "skin": {
+      "chrome": "coloros",
+      "bar": "phone",
+      "menu": "coloros",
+      "accent": "#00a86b",
+      "font": "OPPOSans,'Noto Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "流体云、AI 消除、跨端互传。国产 ROM 的竞争从界面转向了端侧 AI。"
+  }
+]

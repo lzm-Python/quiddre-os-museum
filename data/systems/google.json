@@ -1,1 +1,207 @@
-[{"id":"android15","name":"Android","version":"1.5 Cupcake","vendor":"Google","vendorId":"google","year":2009,"hall":"google","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/android15.jpg","skin":{"chrome":"android-old","bar":"phone","menu":"android-old","accent":"#8ab923","font":"Droid Sans,'Noto Sans SC',sans-serif"},"note":"第一个带软键盘的安卓，虚拟键盘取代实体键。甜点代号从这里开始，一路甜到 Android 14。"},{"id":"android23","name":"Android","version":"2.3 Gingerbread","vendor":"Google","vendorId":"google","year":2010,"hall":"google","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/android23.jpg","skin":{"chrome":"android-old","bar":"phone","menu":"android-old","accent":"#a4c639","font":"Roboto,'Noto Sans SC',sans-serif"},"note":"绿色机器人、黑色通知栏、实体四键。刷机、ROM、root 的黄金年代。"},{"id":"android30","name":"Android","version":"3.0 Honeycomb","vendor":"Google","vendorId":"google","year":2011,"hall":"google","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/android30.jpg","skin":{"chrome":"android-holo","bar":"phone","menu":"android-holo","accent":"#33b5e5","font":"Roboto,'Noto Sans SC',sans-serif","tablet":true},"note":"专为平板做的版本，Holo 深色主题、底部系统栏、动作栏。它是手机版的一次跑偏，也是 Material 的预演。"},{"id":"android44","name":"Android","version":"4.4 KitKat","vendor":"Google","vendorId":"google","year":2013,"hall":"google","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/android44.jpg","skin":{"chrome":"android-kk","bar":"phone","menu":"android-kk","accent":"#33b5e5","font":"Roboto,'Noto Sans SC',sans-serif"},"note":"全息蓝、透明状态栏、卡片式最近任务。安卓第一次在设计上跟上了 iOS。"},{"id":"android50","name":"Android","version":"5.0 Lollipop","vendor":"Google","vendorId":"google","year":2014,"hall":"google","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/android50.jpg","skin":{"chrome":"android-material","bar":"phone","menu":"android-material","accent":"#4285f4","font":"Roboto,'Noto Sans SC',sans-serif","material":true},"note":"Material Design 首次登场，涟漪、纸张层叠、彩色状态栏。安卓从能用跨到好看。"},{"id":"android70","name":"Android","version":"7.0 Nougat","vendor":"Google","vendorId":"google","year":2016,"hall":"google","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/android70.jpg","skin":{"chrome":"android-material","bar":"phone","menu":"android-material","accent":"#4285f4","font":"Roboto,'Noto Sans SC',sans-serif","material":true},"note":"分屏多任务、通知直接回复、快捷设置磁贴。安卓开始做真正提升效率的事。"},{"id":"android10","name":"Android","version":"10","vendor":"Google","vendorId":"google","year":2019,"hall":"google","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/android10.jpg","skin":{"chrome":"android10","bar":"phone","menu":"android10","accent":"#4285f4","font":"Roboto,'Noto Sans SC',sans-serif"},"note":"手势导航、深色模式、系统级圆角。安卓开始收掉返回键，全面屏手势成了标准。"},{"id":"android12","name":"Android","version":"12","vendor":"Google","vendorId":"google","year":2021,"hall":"google","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/android12.jpg","skin":{"chrome":"android-material","bar":"phone","menu":"android12","accent":"#6750a4","font":"'Google Sans','Noto Sans SC',sans-serif","material":true},"note":"Material You 上线，系统颜色跟着壁纸变。安卓第一次把个性化做进了系统底层。"},{"id":"android14","name":"Android","version":"14","vendor":"Google","vendorId":"google","year":2023,"hall":"google","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/android14.jpg","skin":{"chrome":"android14","bar":"phone","menu":"android14","accent":"#7c4dff","font":"'Google Sans','Noto Sans SC',sans-serif","material":true},"note":"Material You 动态取色，图标圆角统一。安卓学会了自我定制，也学会了每年只改一点点。"},{"id":"chromeos","name":"ChromeOS","version":"116","vendor":"Google","vendorId":"google","year":2023,"hall":"google","shell":"monitor","screenType":"desktop","wallpaper":"assets/wallpapers/chromeos.jpg","skin":{"chrome":"chromeos","bar":"shelf","menu":"launcher","accent":"#1a73e8","font":"Roboto,'Noto Sans SC',sans-serif"},"note":"整个系统就是一个浏览器。启动八秒、没有病毒、教育市场横扫，也是 Linux 内核的另一种胜利。"}]
+[
+  {
+    "id": "android15",
+    "name": "Android",
+    "version": "1.5 Cupcake",
+    "vendor": "Google",
+    "vendorId": "google",
+    "year": 2009,
+    "hall": "google",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/android15.svg",
+    "skin": {
+      "chrome": "android-old",
+      "bar": "phone",
+      "menu": "android-old",
+      "accent": "#8ab923",
+      "font": "Droid Sans,'Noto Sans SC',sans-serif"
+    },
+    "note": "第一个带软键盘的安卓，虚拟键盘取代实体键。甜点代号从这里开始，一路甜到 Android 14。"
+  },
+  {
+    "id": "android23",
+    "name": "Android",
+    "version": "2.3 Gingerbread",
+    "vendor": "Google",
+    "vendorId": "google",
+    "year": 2010,
+    "hall": "google",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/android23.svg",
+    "skin": {
+      "chrome": "android-old",
+      "bar": "phone",
+      "menu": "android-old",
+      "accent": "#a4c639",
+      "font": "Roboto,'Noto Sans SC',sans-serif"
+    },
+    "note": "绿色机器人、黑色通知栏、实体四键。刷机、ROM、root 的黄金年代。"
+  },
+  {
+    "id": "android30",
+    "name": "Android",
+    "version": "3.0 Honeycomb",
+    "vendor": "Google",
+    "vendorId": "google",
+    "year": 2011,
+    "hall": "google",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/android30.svg",
+    "skin": {
+      "chrome": "android-holo",
+      "bar": "phone",
+      "menu": "android-holo",
+      "accent": "#33b5e5",
+      "font": "Roboto,'Noto Sans SC',sans-serif",
+      "tablet": true
+    },
+    "note": "专为平板做的版本，Holo 深色主题、底部系统栏、动作栏。它是手机版的一次跑偏，也是 Material 的预演。"
+  },
+  {
+    "id": "android44",
+    "name": "Android",
+    "version": "4.4 KitKat",
+    "vendor": "Google",
+    "vendorId": "google",
+    "year": 2013,
+    "hall": "google",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/android44.svg",
+    "skin": {
+      "chrome": "android-kk",
+      "bar": "phone",
+      "menu": "android-kk",
+      "accent": "#33b5e5",
+      "font": "Roboto,'Noto Sans SC',sans-serif"
+    },
+    "note": "全息蓝、透明状态栏、卡片式最近任务。安卓第一次在设计上跟上了 iOS。"
+  },
+  {
+    "id": "android50",
+    "name": "Android",
+    "version": "5.0 Lollipop",
+    "vendor": "Google",
+    "vendorId": "google",
+    "year": 2014,
+    "hall": "google",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/android50.svg",
+    "skin": {
+      "chrome": "android-material",
+      "bar": "phone",
+      "menu": "android-material",
+      "accent": "#4285f4",
+      "font": "Roboto,'Noto Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "Material Design 首次登场，涟漪、纸张层叠、彩色状态栏。安卓从能用跨到好看。"
+  },
+  {
+    "id": "android70",
+    "name": "Android",
+    "version": "7.0 Nougat",
+    "vendor": "Google",
+    "vendorId": "google",
+    "year": 2016,
+    "hall": "google",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/android70.svg",
+    "skin": {
+      "chrome": "android-material",
+      "bar": "phone",
+      "menu": "android-material",
+      "accent": "#4285f4",
+      "font": "Roboto,'Noto Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "分屏多任务、通知直接回复、快捷设置磁贴。安卓开始做真正提升效率的事。"
+  },
+  {
+    "id": "android10",
+    "name": "Android",
+    "version": "10",
+    "vendor": "Google",
+    "vendorId": "google",
+    "year": 2019,
+    "hall": "google",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/android10.svg",
+    "skin": {
+      "chrome": "android10",
+      "bar": "phone",
+      "menu": "android10",
+      "accent": "#4285f4",
+      "font": "Roboto,'Noto Sans SC',sans-serif"
+    },
+    "note": "手势导航、深色模式、系统级圆角。安卓开始收掉返回键，全面屏手势成了标准。"
+  },
+  {
+    "id": "android12",
+    "name": "Android",
+    "version": "12",
+    "vendor": "Google",
+    "vendorId": "google",
+    "year": 2021,
+    "hall": "google",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/android12.svg",
+    "skin": {
+      "chrome": "android-material",
+      "bar": "phone",
+      "menu": "android12",
+      "accent": "#6750a4",
+      "font": "'Google Sans','Noto Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "Material You 上线，系统颜色跟着壁纸变。安卓第一次把个性化做进了系统底层。"
+  },
+  {
+    "id": "android14",
+    "name": "Android",
+    "version": "14",
+    "vendor": "Google",
+    "vendorId": "google",
+    "year": 2023,
+    "hall": "google",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/android14.svg",
+    "skin": {
+      "chrome": "android14",
+      "bar": "phone",
+      "menu": "android14",
+      "accent": "#7c4dff",
+      "font": "'Google Sans','Noto Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "Material You 动态取色，图标圆角统一。安卓学会了自我定制，也学会了每年只改一点点。"
+  },
+  {
+    "id": "chromeos",
+    "name": "ChromeOS",
+    "version": "116",
+    "vendor": "Google",
+    "vendorId": "google",
+    "year": 2023,
+    "hall": "google",
+    "shell": "monitor",
+    "screenType": "desktop",
+    "wallpaper": "assets/wallpapers/chromeos.svg",
+    "skin": {
+      "chrome": "chromeos",
+      "bar": "shelf",
+      "menu": "launcher",
+      "accent": "#1a73e8",
+      "font": "Roboto,'Noto Sans SC',sans-serif"
+    },
+    "note": "整个系统就是一个浏览器。启动八秒、没有病毒、教育市场横扫，也是 Linux 内核的另一种胜利。"
+  }
+]

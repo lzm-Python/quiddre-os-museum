@@ -1,1 +1,207 @@
-[{"id":"harmony1","name":"HarmonyOS","version":"1.0","vendor":"Huawei","vendorId":"huawei","year":2019,"hall":"china","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/harmony1.jpg","skin":{"chrome":"harmony","bar":"phone","menu":"harmony","accent":"#0a59f7","font":"'HarmonyOS Sans SC',sans-serif"},"note":"发布在被制裁的那一年。当时还带着 AOSP 内核，更多是备胎与智慧屏系统。"},{"id":"harmony2","name":"HarmonyOS","version":"2.0","vendor":"Huawei","vendorId":"huawei","year":2021,"hall":"china","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/harmony2.jpg","skin":{"chrome":"harmony","bar":"phone","menu":"harmony","accent":"#0a59f7","font":"'HarmonyOS Sans SC',sans-serif","material":true},"note":"第一次大规模上手机。控制中心、超级终端、分布式文件，鸿蒙把多设备讲成了卖点。"},{"id":"harmony4","name":"HarmonyOS","version":"4.0","vendor":"Huawei","vendorId":"huawei","year":2023,"hall":"china","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/harmony4.jpg","skin":{"chrome":"harmony","bar":"phone","menu":"harmony","accent":"#0a59f7","font":"'HarmonyOS Sans SC',sans-serif","material":true},"note":"实况窗、个性主题、方舟引擎。鸿蒙 4 是兼容安卓的最后一站。"},{"id":"harmonynext","name":"HarmonyOS","version":"NEXT","vendor":"Huawei","vendorId":"huawei","year":2024,"hall":"china","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/harmonynext.jpg","skin":{"chrome":"harmony","bar":"phone","menu":"harmony","accent":"#0a59f7","font":"'HarmonyOS Sans SC',sans-serif","material":true},"note":"彻底砍掉 AOSP，纯鸿蒙内核加自研编译器。第一个敢把安卓兼容层整个删掉的国产系统。"},{"id":"deepin15","name":"deepin","version":"15","vendor":"Deepin","vendorId":"deepin","year":2016,"hall":"china","shell":"monitor","screenType":"desktop","wallpaper":"assets/wallpapers/deepin15.jpg","skin":{"chrome":"deepin","bar":"top","menu":"launcher","accent":"#2c7be5","font":"'Noto Sans SC',sans-serif","dock":true},"note":"DDE 第一次做出自己的味道：控制中心、毛玻璃、统一图标。国产桌面开始讲设计。"},{"id":"deepin","name":"deepin","version":"23","vendor":"Deepin","vendorId":"deepin","year":2023,"hall":"china","shell":"monitor","screenType":"desktop","wallpaper":"assets/wallpapers/deepin.jpg","skin":{"chrome":"deepin","bar":"top","menu":"launcher","accent":"#008cff","font":"'Noto Sans SC',sans-serif","dock":true},"note":"国产桌面 Linux 里审美最能打的，DDE 自己写了一套完整的桌面环境，连图标都是自绘的。"},{"id":"uos","name":"统信 UOS","version":"20","vendor":"UnionTech","vendorId":"uos","year":2020,"hall":"china","shell":"monitor","screenType":"desktop","wallpaper":"assets/wallpapers/uos.jpg","skin":{"chrome":"deepin","bar":"bottom","menu":"launcher","accent":"#2a6fdb","font":"'Noto Sans SC',sans-serif"},"note":"从 deepin 商业化分出来的政企版本，装机量最大的国产桌面系统，主打信创替代。"},{"id":"kylin","name":"银河麒麟","version":"V10","vendor":"Kylin","vendorId":"kylin","year":2022,"hall":"china","shell":"monitor","screenType":"desktop","wallpaper":"assets/wallpapers/kylin.jpg","skin":{"chrome":"deepin","bar":"bottom","menu":"classic","accent":"#1a5fb4","font":"'Noto Sans SC',sans-serif"},"note":"军工和政务出身，飞腾、龙芯、鲲鹏全都要适配。国产化替代里最硬的一条线。"},{"id":"yunos","name":"YunOS","version":"3","vendor":"Alibaba","vendorId":"alibaba","year":2011,"hall":"china","shell":"phone","screenType":"phone","wallpaper":"assets/wallpapers/yunos.jpg","skin":{"chrome":"yunos","bar":"phone","menu":"android-old","accent":"#ff6a00","font":"'Noto Sans SC',sans-serif"},"note":"阿里基于 Linux 做的手机系统，当年装进过魅族、天语、朵唯。国产移动系统的第一次尝试。"},{"id":"redflag","name":"红旗 Linux","version":"3.0","vendor":"Red Flag","vendorId":"redflag","year":2003,"hall":"china","shell":"monitor","screenType":"desktop","wallpaper":"assets/wallpapers/redflag.jpg","skin":{"chrome":"kde","bar":"bottom","menu":"kde","accent":"#b32017","font":"'Noto Sans SC',sans-serif"},"note":"中科院软件所出品，政府办公采购的第一批国产系统。红色旗帜图标是一代人的记忆。"}]
+[
+  {
+    "id": "harmony1",
+    "name": "HarmonyOS",
+    "version": "1.0",
+    "vendor": "Huawei",
+    "vendorId": "huawei",
+    "year": 2019,
+    "hall": "china",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/harmony1.svg",
+    "skin": {
+      "chrome": "harmony",
+      "bar": "phone",
+      "menu": "harmony",
+      "accent": "#0a59f7",
+      "font": "'HarmonyOS Sans SC',sans-serif"
+    },
+    "note": "发布在被制裁的那一年。当时还带着 AOSP 内核，更多是备胎与智慧屏系统。"
+  },
+  {
+    "id": "harmony2",
+    "name": "HarmonyOS",
+    "version": "2.0",
+    "vendor": "Huawei",
+    "vendorId": "huawei",
+    "year": 2021,
+    "hall": "china",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/harmony2.svg",
+    "skin": {
+      "chrome": "harmony",
+      "bar": "phone",
+      "menu": "harmony",
+      "accent": "#0a59f7",
+      "font": "'HarmonyOS Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "第一次大规模上手机。控制中心、超级终端、分布式文件，鸿蒙把多设备讲成了卖点。"
+  },
+  {
+    "id": "harmony4",
+    "name": "HarmonyOS",
+    "version": "4.0",
+    "vendor": "Huawei",
+    "vendorId": "huawei",
+    "year": 2023,
+    "hall": "china",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/harmony4.svg",
+    "skin": {
+      "chrome": "harmony",
+      "bar": "phone",
+      "menu": "harmony",
+      "accent": "#0a59f7",
+      "font": "'HarmonyOS Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "实况窗、个性主题、方舟引擎。鸿蒙 4 是兼容安卓的最后一站。"
+  },
+  {
+    "id": "harmonynext",
+    "name": "HarmonyOS",
+    "version": "NEXT",
+    "vendor": "Huawei",
+    "vendorId": "huawei",
+    "year": 2024,
+    "hall": "china",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/harmonynext.svg",
+    "skin": {
+      "chrome": "harmony",
+      "bar": "phone",
+      "menu": "harmony",
+      "accent": "#0a59f7",
+      "font": "'HarmonyOS Sans SC',sans-serif",
+      "material": true
+    },
+    "note": "彻底砍掉 AOSP，纯鸿蒙内核加自研编译器。第一个敢把安卓兼容层整个删掉的国产系统。"
+  },
+  {
+    "id": "deepin15",
+    "name": "deepin",
+    "version": "15",
+    "vendor": "Deepin",
+    "vendorId": "deepin",
+    "year": 2016,
+    "hall": "china",
+    "shell": "monitor",
+    "screenType": "desktop",
+    "wallpaper": "assets/wallpapers/deepin15.svg",
+    "skin": {
+      "chrome": "deepin",
+      "bar": "top",
+      "menu": "launcher",
+      "accent": "#2c7be5",
+      "font": "'Noto Sans SC',sans-serif",
+      "dock": true
+    },
+    "note": "DDE 第一次做出自己的味道：控制中心、毛玻璃、统一图标。国产桌面开始讲设计。"
+  },
+  {
+    "id": "deepin",
+    "name": "deepin",
+    "version": "23",
+    "vendor": "Deepin",
+    "vendorId": "deepin",
+    "year": 2023,
+    "hall": "china",
+    "shell": "monitor",
+    "screenType": "desktop",
+    "wallpaper": "assets/wallpapers/deepin.svg",
+    "skin": {
+      "chrome": "deepin",
+      "bar": "top",
+      "menu": "launcher",
+      "accent": "#008cff",
+      "font": "'Noto Sans SC',sans-serif",
+      "dock": true
+    },
+    "note": "国产桌面 Linux 里审美最能打的，DDE 自己写了一套完整的桌面环境，连图标都是自绘的。"
+  },
+  {
+    "id": "uos",
+    "name": "统信 UOS",
+    "version": "20",
+    "vendor": "UnionTech",
+    "vendorId": "uos",
+    "year": 2020,
+    "hall": "china",
+    "shell": "monitor",
+    "screenType": "desktop",
+    "wallpaper": "assets/wallpapers/uos.svg",
+    "skin": {
+      "chrome": "deepin",
+      "bar": "bottom",
+      "menu": "launcher",
+      "accent": "#2a6fdb",
+      "font": "'Noto Sans SC',sans-serif"
+    },
+    "note": "从 deepin 商业化分出来的政企版本，装机量最大的国产桌面系统，主打信创替代。"
+  },
+  {
+    "id": "kylin",
+    "name": "银河麒麟",
+    "version": "V10",
+    "vendor": "Kylin",
+    "vendorId": "kylin",
+    "year": 2022,
+    "hall": "china",
+    "shell": "monitor",
+    "screenType": "desktop",
+    "wallpaper": "assets/wallpapers/kylin.svg",
+    "skin": {
+      "chrome": "deepin",
+      "bar": "bottom",
+      "menu": "classic",
+      "accent": "#1a5fb4",
+      "font": "'Noto Sans SC',sans-serif"
+    },
+    "note": "军工和政务出身，飞腾、龙芯、鲲鹏全都要适配。国产化替代里最硬的一条线。"
+  },
+  {
+    "id": "yunos",
+    "name": "YunOS",
+    "version": "3",
+    "vendor": "Alibaba",
+    "vendorId": "alibaba",
+    "year": 2011,
+    "hall": "china",
+    "shell": "phone",
+    "screenType": "phone",
+    "wallpaper": "assets/wallpapers/yunos.svg",
+    "skin": {
+      "chrome": "yunos",
+      "bar": "phone",
+      "menu": "android-old",
+      "accent": "#ff6a00",
+      "font": "'Noto Sans SC',sans-serif"
+    },
+    "note": "阿里基于 Linux 做的手机系统，当年装进过魅族、天语、朵唯。国产移动系统的第一次尝试。"
+  },
+  {
+    "id": "redflag",
+    "name": "红旗 Linux",
+    "version": "3.0",
+    "vendor": "Red Flag",
+    "vendorId": "redflag",
+    "year": 2003,
+    "hall": "china",
+    "shell": "monitor",
+    "screenType": "desktop",
+    "wallpaper": "assets/wallpapers/redflag.svg",
+    "skin": {
+      "chrome": "kde",
+      "bar": "bottom",
+      "menu": "kde",
+      "accent": "#b32017",
+      "font": "'Noto Sans SC',sans-serif"
+    },
+    "note": "中科院软件所出品，政府办公采购的第一批国产系统。红色旗帜图标是一代人的记忆。"
+  }
+]
