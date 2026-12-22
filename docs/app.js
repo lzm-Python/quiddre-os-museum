@@ -149,6 +149,185 @@
     });
   }
 
+  /* ---------------- 故障馆 ---------------- */
+
+  const CRASHES = [
+    {
+      id: 'bsod', name: '蓝屏', year: 1998, vendor: 'Microsoft', platform: 'Windows 98',
+      thumb: 'A fatal exception 0E has occurred at 0028:C0011E36',
+      note: '蓝屏（BSOD）是 Windows 9x 与 NT 系在内核或驱动出错时的最后一道自保：系统停止一切工作，把错误码直接印在屏幕上。0E 表示处理器异常，VXD 是当年 95/98 的虚拟设备驱动。画面之所以用深蓝，是因为它最不容易被误认成正常界面。这里复刻的是 98 的字符模式蓝屏，不是厂商原图。'
+    },
+    {
+      id: 'sadmac', name: 'Sad Mac', year: 1984, vendor: 'Apple', platform: 'System 1.0',
+      thumb: 'Sad Mac 0000000F 00000003',
+      note: 'Sad Mac 是早期 Macintosh 开机自检失败时的画面：黑色屏幕上一个哭脸的方脑壳，下面两行十六进制错误码。它出现在系统还没加载之前，所以连重启对话框都画不出来。0000000F 00000003 是内存或 ROM 自检失败的常见组合。'
+    },
+    {
+      id: 'panic', name: 'Kernel Panic', year: 2003, vendor: 'Linux', platform: 'Linux 2.6',
+      thumb: 'Kernel panic - not syncing: VFS: Unable to mount root fs',
+      note: 'Kernel Panic 是 Linux 内核遇到无法继续执行的错误时的停机：挂不上根文件系统、关键中断失控、内存严重损坏都会走到这里。它不像 Windows 蓝屏那样有专门配色，就是把内核日志原样打到控制台，Call Trace 里全是函数地址。看到这屏，通常意味着只能断电重启。'
+    },
+    {
+      id: 'guru', name: 'Guru Meditation', year: 1987, vendor: 'Commodore', platform: 'AmigaOS 1.3',
+      thumb: 'Software Failure.  Guru Meditation #00000004.0000AAC0',
+      note: 'Guru Meditation 是 Amiga 的崩溃画面：红底、闪烁的红框、一句「软件故障，按左键继续」，再给一个 Guru Meditation 编号。名字来自早期 Meditation 系列产品的玩笑，后来成了 Amiga 用户最熟悉的红屏。编号里前段是 68000 异常码，后段是程序计数器。'
+    }
+  ];
+
+  let currentCrash = null;
+
+  function sceneBsod() {
+    const d = document.createElement('div');
+    d.className = 'cs-bsod';
+    d.innerHTML =
+      '<div class="mark">Windows</div>' +
+      '<p>A fatal exception 0E has occurred at 0028:C0011E36 in VXD VMM(01) +<br>00010E36. The current application will be terminated.</p>' +
+      '<p>*&nbsp; Press any key to continue<br>*&nbsp; Press CTRL+ALT+DEL to restart</p>' +
+      '<div class="keys"><i>*&nbsp; 按任意键继续，或按 Ctrl+Alt+Del 重启</i></div>';
+    return d;
+  }
+
+  function sceneSadMac() {
+    const d = document.createElement('div');
+    d.className = 'cs-sadmac';
+    d.innerHTML =
+      '<svg viewBox="0 0 64 64" fill="none" stroke="#e8e8e8" stroke-width="2" stroke-linecap="square">' +
+      '<rect x="12" y="5" width="40" height="43" rx="5"/>' +
+      '<rect x="17" y="10" width="30" height="29" fill="#000"/>' +
+      '<path d="M23 19 l6 6 M29 19 l-6 6"/>' +
+      '<path d="M35 19 l6 6 M41 19 l-6 6"/>' +
+      '<path d="M25 32 q7 -6 14 0"/>' +
+      '<rect x="28" y="48" width="8" height="5"/>' +
+      '<rect x="19" y="53" width="26" height="3"/>' +
+      '</svg>' +
+      '<div class="code">0000000F&nbsp;&nbsp;00000003</div>' +
+      '<div class="hint">SYSTEM FAILURE · SAD MAC</div>';
+    return d;
+  }
+
+  function scenePanic() {
+    const d = document.createElement('div');
+    d.className = 'cs-panic';
+    d.innerHTML =
+      '<div>Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(0,0)</div>' +
+      '<div class="dim">CPU: 0 PID: 1 Comm: swapper Not tainted 2.6.18-8.el5 #1</div>' +
+      '<div class="dim">Call Trace:</div>' +
+      '<div>&nbsp;[&lt;ffffffff8009b7e2&gt;] panic+0x4e/0x2a0</div>' +
+      '<div>&nbsp;[&lt;ffffffff800a1c11&gt;] mount_block_root+0x1a0/0x220</div>' +
+      '<div>&nbsp;[&lt;ffffffff800a1e0f&gt;] prepare_namespace+0x12f/0x170</div>' +
+      '<div>&nbsp;[&lt;ffffffff80098bb5&gt;] kernel_init+0x1b5/0x210</div>' +
+      '<div class="hot">&lt;0&gt; Kernel panic: Attempted to kill init!</div>' +
+      '<div style="margin-top:10px">&nbsp;<span class="cursor"></span></div>';
+    return d;
+  }
+
+  function sceneGuru() {
+    const d = document.createElement('div');
+    d.className = 'cs-guru';
+    d.innerHTML =
+      '<div class="line1">Software Failure.&nbsp;&nbsp;&nbsp;Press left mouse button to continue.</div>' +
+      '<div class="line2">Guru Meditation #00000004.0000AAC0</div>' +
+      '<div class="soft">AMIGAOS · 1987</div>';
+    return d;
+  }
+
+  function crashScene(c) {
+    if (c.id === 'bsod') return sceneBsod();
+    if (c.id === 'sadmac') return sceneSadMac();
+    if (c.id === 'panic') return scenePanic();
+    return sceneGuru();
+  }
+
+  function showCrash(screen, c) {
+    screen.innerHTML = '';
+    screen.classList.add('crash-screen');
+    screen.appendChild(crashScene(c));
+  }
+
+  function buildCrashCards() {
+    const host = $('crashCards');
+    host.innerHTML = '';
+    CRASHES.forEach(function (c) {
+      const card = document.createElement('article');
+      card.className = 'crash-card';
+      const th = document.createElement('div');
+      th.className = 'crash-thumb';
+      th.dataset.theme = c.id === 'sadmac' ? 'sadmac' : c.id;
+      const t = document.createElement('span');
+      t.textContent = c.thumb;
+      th.appendChild(t);
+      const meta = document.createElement('div');
+      meta.className = 'crash-meta';
+      const b = document.createElement('b');
+      b.textContent = c.name;
+      const s = document.createElement('small');
+      s.textContent = c.year + ' · ' + c.platform;
+      meta.appendChild(b); meta.appendChild(s);
+      card.appendChild(th); card.appendChild(meta);
+      card.addEventListener('click', function () { enterCrash(c); });
+      host.appendChild(card);
+    });
+  }
+
+  function enterCrash(c) {
+    currentCrash = c;
+    currentSystem = null;
+    currentDesk = null;
+    $('lobby').hidden = true;
+    $('stage').hidden = false;
+    $('stageName').textContent = c.name;
+    $('stageVer').textContent = c.platform + ' · ' + c.vendor + ' · ' + c.year;
+    $('notePanel').hidden = true;
+    $('noteTitle').textContent = c.name + ' · ' + c.platform;
+    $('noteBody').innerHTML = '<dl>' +
+      '<dt>年代</dt><dd>' + c.year + '</dd>' +
+      '<dt>平台</dt><dd>' + c.platform + '</dd>' +
+      '<dt>厂商</dt><dd>' + c.vendor + '</dd>' +
+      '<dt>性质</dt><dd>崩溃画面复刻</dd>' +
+      '</dl><p class="note-quote">' + c.note + '</p>';
+
+    const device = $('device');
+    device.className = 'device monitor';
+    device.innerHTML = '';
+
+    const bezel = document.createElement('div');
+    bezel.className = 'bezel';
+    const screen = document.createElement('div');
+    screen.className = 'screen crash-screen';
+    bezel.appendChild(screen);
+    const brand = document.createElement('div');
+    brand.className = 'bezel-brand';
+    brand.textContent = c.vendor;
+    bezel.appendChild(brand);
+
+    const stand = document.createElement('div');
+    stand.className = 'stand';
+
+    const caption = document.createElement('div');
+    caption.className = 'crash-caption';
+    caption.textContent = '点击屏幕 = 按任意键重启';
+
+    device.appendChild(bezel);
+    device.appendChild(stand);
+    device.appendChild(caption);
+
+    showCrash(screen, c);
+
+    screen.addEventListener('click', function () {
+      if (screen.dataset.rebooting) return;
+      screen.dataset.rebooting = '1';
+      screen.innerHTML = '';
+      const r = document.createElement('div');
+      r.className = 'cs-reboot';
+      r.textContent = 'Restarting…';
+      screen.appendChild(r);
+      setTimeout(function () {
+        delete screen.dataset.rebooting;
+        showCrash(screen, c);
+      }, 900);
+    });
+  }
+
   /* ---------------- 进入展品 ---------------- */
 
   function boot(sys, done) {
@@ -203,13 +382,19 @@
     $('stage').hidden = true;
     $('lobby').hidden = false;
     $('device').innerHTML = '';
+    $('device').className = 'device';
     currentDesk = null;
     currentSystem = null;
+    currentCrash = null;
   }
 
   /* ---------------- 键盘 ---------------- */
 
   function keyRouter(e) {
+    if (currentCrash) {
+      if (e.key === 'Escape') backToLobby();
+      return;
+    }
     if (!currentDesk) return;
     if (e.key === 'Escape') { backToLobby(); return; }
     if (currentDesk._termKey) currentDesk._termKey(e);
@@ -247,6 +432,7 @@
 
     buildHallNav();
     buildGrid();
+    buildCrashCards();
 
     $('searchInput').addEventListener('input', function (e) {
       keyword = e.target.value.trim();

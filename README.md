@@ -38,6 +38,7 @@ npm start
 - 诺基亚：直板机外壳 + 实体键盘，屏幕内是九宫格菜单与软键。
 - 终端系统（MS-DOS、CP/M 等）：屏幕就是命令行，可直接敲 `dir`、`cls`、`ver`、`help`。
 - 小游戏：Windows 3.1 / 95 / 98 / XP 的桌面与开始菜单里有「扫雷」「纸牌」「画图」。扫雷是 9×9 十雷、首点必安全、右键插旗；纸牌是可通关的 Klondike（点牌选中，再点目标堆，双击直接送上家）；画图有 16 色、三档笔宽、橡皮和清空。3.1 没有开始菜单，从「程序管理器 → 游戏」组里打开。
+- 故障馆：大厅底部固定四台「停机现场」——Windows 98 蓝屏、System 1.0 Sad Mac、Linux 2.6 Kernel Panic、AmigaOS 1.3 Guru Meditation。点开进入展台，屏幕里就是当年的崩溃原样，点屏幕等于按任意键重启，右上角「史料卡」写这四种崩溃各自的来历。
 
 ## 目录结构
 
@@ -56,13 +57,14 @@ os-museum/
 │     └─ skins.css         59 种系统外观变量
 ├─ assets/
 │  ├─ wallpapers/          真实壁纸，命名规则见运行 node tools/gen-manifest.js 生成的素材清单
-│  ├─ icons/<系统id>/      该系统自己的图标
+│  ├─ icons/<系统id>/       该系统自己的图标（PNG 真图优先，缺失时用同名 SVG）
 │  ├─ logos/               厂商 Logo
 │  └─ manifest.json        机器可读的素材索引
 ├─ docs/                   网页版构建产物（GitHub Pages 用它发布，勿手改）
 └─ tools/
    ├─ gen-manifest.js      改了展品数据之后重新生成素材清单
    ├─ gen-wallpapers.js    给缺壁纸的展品按年代模板生成 SVG 底图
+   ├─ gen-icons.js         给缺图标的系统按外壳风格生成 SVG 图标
    ├─ build-web.ps1        重新生成 docs/ 网页版
    └─ serve-web.js         本地起静态服务预览网页版
 ```
@@ -70,6 +72,7 @@ os-museum/
 ## 素材规则
 
 - 壁纸以该系统真实的默认壁纸为准；仓库里暂缺图的机器，用 `tools/gen-wallpapers.js` 按年代气质程序生成 SVG 示意底图（点阵、Aero 斜光、Metro 色块、Bloom 柔光、Aqua 光带等模板），这类底图是**复刻示意**，不是厂商原图，界面上不冒充真实截图。
+- 图标优先用 `assets/icons/<系统id>/<图标名>.png` 真图；没有真图时，`tools/gen-icons.js` 按外壳风格生成同名 `.svg`（立体灰、像素黑白、Aqua 高光、现代扁平、诺基亚浅底五种），代码会先试 PNG 再退回 SVG。
 - 数据里带 `solid` 底色的系统（Windows 1.x / 2.x、NT 4.0、95、98、3.x）：它们当年桌面本来就是纯色，直接保留纯色，不另配图。
 - 缺少图片时，界面会显示「缺失素材」并写出期望路径，不会伪装成真实壁纸。
 - 所有引用都是相对路径（`assets/wallpapers/winxp_bliss.jpg`），没有任何外部链接。

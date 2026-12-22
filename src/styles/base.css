@@ -368,3 +368,140 @@ body.booting .lobby { opacity: 0; }
 .is-desktop .logo-only { display: block; }
 
 [hidden] { display: none !important; }
+
+/* ---------------- 故障馆 ---------------- */
+
+.crash-hall {
+  flex: none;
+  padding: 26px 34px 34px;
+  border-top: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(20, 12, 12, .55) 0%, rgba(10, 10, 12, 0) 100%);
+}
+.crash-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 14px; }
+.crash-head h2 { font-size: 15px; letter-spacing: .16em; color: #d8cfc0; font-weight: 600; }
+.crash-head p { font-size: 12px; color: var(--ink-faint); }
+
+.crash-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
+
+.crash-card {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform .2s, border-color .2s, box-shadow .2s;
+}
+.crash-card:hover { transform: translateY(-3px); border-color: rgba(190, 80, 70, .5); box-shadow: 0 14px 30px rgba(0, 0, 0, .55); }
+
+.crash-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Lucida Console", Consolas, monospace;
+  overflow: hidden;
+}
+.crash-thumb[data-theme="bsod"] { background: #0000aa; color: #fff; }
+.crash-thumb[data-theme="sadmac"] { background: #000; color: #e6e6e6; }
+.crash-thumb[data-theme="panic"] { background: #000; color: #cfcfcf; }
+.crash-thumb[data-theme="guru"] {
+  background: #8a0b0b;
+  color: #f3e6c8;
+  box-shadow: inset 0 0 0 10px #d21b1b;
+}
+.crash-thumb span { font-size: 11px; letter-spacing: .04em; text-align: center; padding: 0 12px; line-height: 1.5; }
+.crash-thumb[data-theme="bsod"] span { font-size: 10px; }
+.crash-thumb[data-theme="guru"] span { letter-spacing: .02em; }
+
+.crash-meta { padding: 10px 12px 12px; }
+.crash-meta b { display: block; font-size: 13px; color: var(--ink); letter-spacing: .02em; }
+.crash-meta small { display: block; margin-top: 4px; font-size: 11px; color: var(--ink-faint); }
+
+/* 展台上的崩溃画面 */
+.crash-caption {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 11.5px;
+  color: #7d7466;
+  letter-spacing: .08em;
+}
+.crash-screen { cursor: pointer; user-select: none; }
+
+.cs-bsod {
+  position: absolute; inset: 0;
+  background: #0000aa;
+  color: #ffffff;
+  font-family: "Lucida Console", Consolas, monospace;
+  padding: 8% 9%;
+  display: flex; flex-direction: column;
+}
+.cs-bsod .mark {
+  align-self: center;
+  background: #b8b8b8;
+  color: #0000aa;
+  font-family: "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  padding: 1px 10px 2px;
+  letter-spacing: .04em;
+  margin-bottom: 16px;
+}
+.cs-bsod p { font-size: 12px; line-height: 1.75; margin: 0 0 10px; }
+.cs-bsod .keys { margin-top: auto; font-size: 11.5px; line-height: 1.9; }
+.cs-bsod .keys i { font-style: normal; color: #dcdcff; }
+
+.cs-sadmac {
+  position: absolute; inset: 0;
+  background: #000;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 16px;
+}
+.cs-sadmac svg { width: 30%; max-width: 170px; }
+.cs-sadmac .code {
+  font-family: "Lucida Console", Consolas, monospace;
+  color: #d8d8d8;
+  font-size: 12px;
+  letter-spacing: .18em;
+}
+.cs-sadmac .hint { color: #5f5f5f; font-size: 10.5px; letter-spacing: .2em; }
+
+.cs-panic {
+  position: absolute; inset: 0;
+  background: #000;
+  color: #d2d2d2;
+  font-family: "Lucida Console", Consolas, monospace;
+  font-size: 11.5px;
+  line-height: 1.65;
+  padding: 5% 5.5%;
+  overflow: hidden;
+}
+.cs-panic .hot { color: #ff8a8a; }
+.cs-panic .dim { color: #6a6a6a; }
+.cs-panic .cursor { display: inline-block; width: 7px; height: 12px; background: #d2d2d2; animation: blink 1s steps(1) infinite; vertical-align: middle; }
+@keyframes blink { 50% { opacity: 0; } }
+
+.cs-guru {
+  position: absolute; inset: 0;
+  background: #6d0808;
+  box-shadow: inset 0 0 0 26px #d21b1b;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 18px;
+  color: #f6ecd2;
+  font-family: "Times New Roman", "SimSun", serif;
+  animation: guruPulse 1.6s steps(2) infinite;
+}
+@keyframes guruPulse { 50% { box-shadow: inset 0 0 0 26px #a31414; } }
+.cs-guru .line1 { font-size: clamp(13px, 2.1vw, 19px); letter-spacing: .02em; }
+.cs-guru .line2 { font-family: "Lucida Console", Consolas, monospace; font-size: clamp(11px, 1.5vw, 14px); letter-spacing: .06em; color: #ffe9b0; }
+.cs-guru .soft { font-size: 10px; letter-spacing: .22em; color: rgba(255, 235, 200, .55); }
+
+.cs-reboot {
+  position: absolute; inset: 0;
+  background: #000;
+  display: flex; align-items: center; justify-content: center;
+  color: #8d8d8d;
+  font-family: "Lucida Console", Consolas, monospace;
+  font-size: 12px;
+  letter-spacing: .2em;
+}
+
