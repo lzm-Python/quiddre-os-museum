@@ -9,7 +9,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/kde1.jpg",
+    "wallpaper": "assets/wallpapers/kde1.svg",
     "skin": {
       "chrome": "kde",
       "bar": "bottom",
@@ -29,7 +29,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/kde3.jpg",
+    "wallpaper": "assets/wallpapers/kde3.svg",
     "skin": {
       "chrome": "kde",
       "bar": "bottom",
@@ -49,7 +49,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/plasma6.jpg",
+    "wallpaper": "assets/wallpapers/plasma6.svg",
     "skin": {
       "chrome": "kde",
       "bar": "bottom",
@@ -70,7 +70,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/ubuntu410.jpg",
+    "wallpaper": "assets/wallpapers/ubuntu410.svg",
     "skin": {
       "chrome": "gnome",
       "bar": "top",
@@ -90,7 +90,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/ubuntu1010.jpg",
+    "wallpaper": "assets/wallpapers/ubuntu1010.svg",
     "skin": {
       "chrome": "unity",
       "bar": "top",
@@ -111,7 +111,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/ubuntu.jpg",
+    "wallpaper": "assets/wallpapers/ubuntu.svg",
     "skin": {
       "chrome": "gnome",
       "bar": "top",
@@ -132,7 +132,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/debian.jpg",
+    "wallpaper": "assets/wallpapers/debian.svg",
     "skin": {
       "chrome": "gnome",
       "bar": "top",
@@ -152,7 +152,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/arch.jpg",
+    "wallpaper": "assets/wallpapers/arch.svg",
     "skin": {
       "chrome": "tiled",
       "bar": "none",
@@ -173,7 +173,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/kali.jpg",
+    "wallpaper": "assets/wallpapers/kali.svg",
     "skin": {
       "chrome": "gnome-dark",
       "bar": "top",
@@ -195,7 +195,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/redhat.jpg",
+    "wallpaper": "assets/wallpapers/redhat.svg",
     "skin": {
       "chrome": "gnome",
       "bar": "bottom",
@@ -215,7 +215,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/fedora.jpg",
+    "wallpaper": "assets/wallpapers/fedora.svg",
     "skin": {
       "chrome": "gnome",
       "bar": "top",
@@ -235,7 +235,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/mint.jpg",
+    "wallpaper": "assets/wallpapers/mint.svg",
     "skin": {
       "chrome": "mint",
       "bar": "bottom",
@@ -255,7 +255,7 @@
     "hall": "linux",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/steamdeck.jpg",
+    "wallpaper": "assets/wallpapers/steamdeck.svg",
     "skin": {
       "chrome": "steam",
       "bar": "bottom",

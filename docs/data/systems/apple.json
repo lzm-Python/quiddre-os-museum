@@ -9,7 +9,7 @@
     "hall": "apple",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/system1.jpg",
+    "wallpaper": "assets/wallpapers/system1.svg",
     "skin": {
       "chrome": "macclassic",
       "bar": "top",
@@ -29,7 +29,7 @@
     "hall": "apple",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/system6.jpg",
+    "wallpaper": "assets/wallpapers/system6.svg",
     "skin": {
       "chrome": "macclassic",
       "bar": "top",
@@ -49,7 +49,7 @@
     "hall": "apple",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/classicmac.jpg",
+    "wallpaper": "assets/wallpapers/classicmac.svg",
     "skin": {
       "chrome": "macclassic",
       "bar": "top",
@@ -69,7 +69,7 @@
     "hall": "apple",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/macos8.jpg",
+    "wallpaper": "assets/wallpapers/macos8.svg",
     "skin": {
       "chrome": "platinum",
       "bar": "top",
@@ -89,7 +89,7 @@
     "hall": "apple",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/macos9.jpg",
+    "wallpaper": "assets/wallpapers/macos9.svg",
     "skin": {
       "chrome": "platinum",
       "bar": "top",
@@ -109,7 +109,7 @@
     "hall": "apple",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/osx100.jpg",
+    "wallpaper": "assets/wallpapers/osx100.svg",
     "skin": {
       "chrome": "aqua",
       "bar": "top",
@@ -129,7 +129,7 @@
     "hall": "apple",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/osx104.jpg",
+    "wallpaper": "assets/wallpapers/osx104.svg",
     "skin": {
       "chrome": "aqua",
       "bar": "top",
@@ -150,7 +150,7 @@
     "hall": "apple",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/osx109.jpg",
+    "wallpaper": "assets/wallpapers/osx109.svg",
     "skin": {
       "chrome": "aqua-flat",
       "bar": "top",
@@ -171,7 +171,7 @@
     "hall": "apple",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/bigsur.jpg",
+    "wallpaper": "assets/wallpapers/bigsur.svg",
     "skin": {
       "chrome": "macos",
       "bar": "top",
@@ -192,7 +192,7 @@
     "hall": "apple",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/macos.jpg",
+    "wallpaper": "assets/wallpapers/macos.svg",
     "skin": {
       "chrome": "macos",
       "bar": "top",
@@ -213,7 +213,7 @@
     "hall": "apple",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/iphoneos1.jpg",
+    "wallpaper": "assets/wallpapers/iphoneos1.svg",
     "skin": {
       "chrome": "ios1",
       "bar": "phone",
@@ -233,7 +233,7 @@
     "hall": "apple",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/iphoneos3.jpg",
+    "wallpaper": "assets/wallpapers/iphoneos3.svg",
     "skin": {
       "chrome": "ios3",
       "bar": "phone",
@@ -253,7 +253,7 @@
     "hall": "apple",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/ios6.jpg",
+    "wallpaper": "assets/wallpapers/ios6.svg",
     "skin": {
       "chrome": "ios6",
       "bar": "phone",
@@ -273,7 +273,7 @@
     "hall": "apple",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/ios7.jpg",
+    "wallpaper": "assets/wallpapers/ios7.svg",
     "skin": {
       "chrome": "ios7",
       "bar": "phone",
@@ -293,7 +293,7 @@
     "hall": "apple",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/ios17.jpg",
+    "wallpaper": "assets/wallpapers/ios17.svg",
     "skin": {
       "chrome": "ios17",
       "bar": "phone",

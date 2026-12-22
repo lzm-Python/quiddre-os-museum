@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><linearGradient id="aq" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#a1cded"/><stop offset="52%" stop-color="#2f8fd8"/><stop offset="100%" stop-color="#123652"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="46%" r="52%"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="60%" stop-color="#ffffff" stop-opacity="0.10"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<linearGradient id="band" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="45%" stop-color="#fff" stop-opacity="0.28"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="sb" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="46"/></filter>
+<radialGradient id="vig" cx="50%" cy="45%" r="75%">
+<stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.30"/></radialGradient></defs>
+<rect width="1600" height="1000" fill="#000"/><rect width="1600" height="1000" fill="url(#aq)"/>
+<rect width="1600" height="1000" fill="url(#glow)"/>
+<ellipse cx="800" cy="520" rx="600" ry="150" fill="#fff" opacity="0.30" filter="url(#sb)"/>
+<g transform="rotate(-12 800 500)"><rect x="120" y="430" width="1360" height="110" fill="url(#band)"/></g>
+<path d="M0,880 C320,830 620,930 900,900 C1180,870 1400,910 1600,880 L1600,1000 L0,1000 Z" fill="#1b537d" opacity="0.6"/><rect width="1600" height="1000" fill="url(#vig)"/>
+</svg>

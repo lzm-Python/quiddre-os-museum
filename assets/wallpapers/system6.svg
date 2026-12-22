@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><pattern id="dt" width="4" height="4" patternUnits="userSpaceOnUse">
+<rect width="4" height="4" fill="#d9d9d9"/>
+<rect width="2" height="2" fill="#c3c3c3"/>
+<rect x="2" y="2" width="2" height="2" fill="#c3c3c3"/></pattern>
+<linearGradient id="dv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.10"/><stop offset="1" stop-color="#000" stop-opacity="0.06"/></linearGradient>
+<radialGradient id="vig" cx="50%" cy="45%" r="75%">
+<stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.30"/></radialGradient></defs>
+<rect width="1600" height="1000" fill="#000"/><rect width="1600" height="1000" fill="url(#dt)"/><rect width="1600" height="1000" fill="url(#dv)"/><rect width="1600" height="1000" fill="url(#vig)"/>
+</svg>

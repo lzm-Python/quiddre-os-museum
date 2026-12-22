@@ -9,7 +9,7 @@
     "hall": "china",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/harmony1.jpg",
+    "wallpaper": "assets/wallpapers/harmony1.svg",
     "skin": {
       "chrome": "harmony",
       "bar": "phone",
@@ -29,7 +29,7 @@
     "hall": "china",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/harmony2.jpg",
+    "wallpaper": "assets/wallpapers/harmony2.svg",
     "skin": {
       "chrome": "harmony",
       "bar": "phone",
@@ -50,7 +50,7 @@
     "hall": "china",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/harmony4.jpg",
+    "wallpaper": "assets/wallpapers/harmony4.svg",
     "skin": {
       "chrome": "harmony",
       "bar": "phone",
@@ -71,7 +71,7 @@
     "hall": "china",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/harmonynext.jpg",
+    "wallpaper": "assets/wallpapers/harmonynext.svg",
     "skin": {
       "chrome": "harmony",
       "bar": "phone",
@@ -92,7 +92,7 @@
     "hall": "china",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/deepin15.jpg",
+    "wallpaper": "assets/wallpapers/deepin15.svg",
     "skin": {
       "chrome": "deepin",
       "bar": "top",
@@ -113,7 +113,7 @@
     "hall": "china",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/deepin.jpg",
+    "wallpaper": "assets/wallpapers/deepin.svg",
     "skin": {
       "chrome": "deepin",
       "bar": "top",
@@ -134,7 +134,7 @@
     "hall": "china",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/uos.jpg",
+    "wallpaper": "assets/wallpapers/uos.svg",
     "skin": {
       "chrome": "deepin",
       "bar": "bottom",
@@ -154,7 +154,7 @@
     "hall": "china",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/kylin.jpg",
+    "wallpaper": "assets/wallpapers/kylin.svg",
     "skin": {
       "chrome": "deepin",
       "bar": "bottom",
@@ -174,7 +174,7 @@
     "hall": "china",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/yunos.jpg",
+    "wallpaper": "assets/wallpapers/yunos.svg",
     "skin": {
       "chrome": "yunos",
       "bar": "phone",
@@ -194,7 +194,7 @@
     "hall": "china",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/redflag.jpg",
+    "wallpaper": "assets/wallpapers/redflag.svg",
     "skin": {
       "chrome": "kde",
       "bar": "bottom",

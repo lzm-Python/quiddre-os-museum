@@ -9,7 +9,7 @@
     "hall": "custom",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/miuiv5.jpg",
+    "wallpaper": "assets/wallpapers/miuiv5.svg",
     "skin": {
       "chrome": "miui",
       "bar": "phone",
@@ -29,7 +29,7 @@
     "hall": "custom",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/miui9.jpg",
+    "wallpaper": "assets/wallpapers/miui9.svg",
     "skin": {
       "chrome": "miui",
       "bar": "phone",
@@ -49,7 +49,7 @@
     "hall": "custom",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/miui.jpg",
+    "wallpaper": "assets/wallpapers/miui.svg",
     "skin": {
       "chrome": "miui",
       "bar": "phone",
@@ -70,7 +70,7 @@
     "hall": "custom",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/hyperos.jpg",
+    "wallpaper": "assets/wallpapers/hyperos.svg",
     "skin": {
       "chrome": "hyperos",
       "bar": "phone",
@@ -91,7 +91,7 @@
     "hall": "custom",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/hyperos2.jpg",
+    "wallpaper": "assets/wallpapers/hyperos2.svg",
     "skin": {
       "chrome": "hyperos",
       "bar": "phone",
@@ -112,7 +112,7 @@
     "hall": "custom",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/oneui1.jpg",
+    "wallpaper": "assets/wallpapers/oneui1.svg",
     "skin": {
       "chrome": "oneui",
       "bar": "phone",
@@ -133,7 +133,7 @@
     "hall": "custom",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/oneui.jpg",
+    "wallpaper": "assets/wallpapers/oneui.svg",
     "skin": {
       "chrome": "oneui",
       "bar": "phone",
@@ -154,7 +154,7 @@
     "hall": "custom",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/coloros13.jpg",
+    "wallpaper": "assets/wallpapers/coloros13.svg",
     "skin": {
       "chrome": "coloros",
       "bar": "phone",
@@ -175,7 +175,7 @@
     "hall": "custom",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/coloros15.jpg",
+    "wallpaper": "assets/wallpapers/coloros15.svg",
     "skin": {
       "chrome": "coloros",
       "bar": "phone",

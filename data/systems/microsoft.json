@@ -9,7 +9,7 @@
     "hall": "microsoft",
     "shell": "monitor",
     "screenType": "terminal",
-    "wallpaper": "assets/wallpapers/msdos.jpg",
+    "wallpaper": "assets/wallpapers/msdos.svg",
     "skin": {
       "chrome": "terminal",
       "bar": "none",
@@ -113,7 +113,12 @@
       "font": "'MS Sans Serif',Tahoma,sans-serif",
       "primaryWindow": "program-manager"
     },
-    "note": "第一个真正卖疯的 Windows。程序管理器、分组图标、Ctrl+C 复制，中国一代人第一次用鼠标就在它上面。"
+    "note": "第一个真正卖疯的 Windows。程序管理器、分组图标、Ctrl+C 复制，中国一代人第一次用鼠标就在它上面。",
+    "apps": [
+      "minesweeper",
+      "solitaire",
+      "paint"
+    ]
   },
   {
     "id": "winnt4",
@@ -155,7 +160,12 @@
       "accent": "#008080",
       "font": "'MS Sans Serif',Tahoma,sans-serif"
     },
-    "note": "开始菜单、任务栏、桌面图标三件套在这一年定型，之后三十年 Windows 都没跳出这个框架。"
+    "note": "开始菜单、任务栏、桌面图标三件套在这一年定型，之后三十年 Windows 都没跳出这个框架。",
+    "apps": [
+      "minesweeper",
+      "solitaire",
+      "paint"
+    ]
   },
   {
     "id": "win98",
@@ -176,7 +186,12 @@
       "accent": "#3a6ea5",
       "font": "'MS Sans Serif',Tahoma,sans-serif"
     },
-    "note": "IE 绑进系统、USB 支持、蓝屏变成一代人的集体记忆。也是最后一个还能进 DOS 的 Windows。"
+    "note": "IE 绑进系统、USB 支持、蓝屏变成一代人的集体记忆。也是最后一个还能进 DOS 的 Windows。",
+    "apps": [
+      "minesweeper",
+      "solitaire",
+      "paint"
+    ]
   },
   {
     "id": "win2000",
@@ -188,7 +203,7 @@
     "hall": "microsoft",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/win2000.jpg",
+    "wallpaper": "assets/wallpapers/win2000.svg",
     "skin": {
       "chrome": "win2000",
       "bar": "bottom",
@@ -208,7 +223,7 @@
     "hall": "microsoft",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/winme.jpg",
+    "wallpaper": "assets/wallpapers/winme.svg",
     "skin": {
       "chrome": "win2000",
       "bar": "bottom",
@@ -228,7 +243,7 @@
     "hall": "microsoft",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/winxp_bliss.jpg",
+    "wallpaper": "assets/wallpapers/winxp.svg",
     "skin": {
       "chrome": "winxp",
       "bar": "bottom",
@@ -236,7 +251,12 @@
       "accent": "#245edb",
       "font": "Tahoma,'Microsoft YaHei',sans-serif"
     },
-    "note": "Bliss 那片草地是史上被看得最多的照片。Luna 蓝色主题、双列开始菜单，在中国活了整整十三年。"
+    "note": "Bliss 那片草地是史上被看得最多的照片。Luna 蓝色主题、双列开始菜单，在中国活了整整十三年。",
+    "apps": [
+      "minesweeper",
+      "solitaire",
+      "paint"
+    ]
   },
   {
     "id": "winvista",
@@ -248,7 +268,7 @@
     "hall": "microsoft",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/winvista.jpg",
+    "wallpaper": "assets/wallpapers/winvista.svg",
     "skin": {
       "chrome": "aero",
       "bar": "bottom",
@@ -268,7 +288,7 @@
     "hall": "microsoft",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/win7.jpg",
+    "wallpaper": "assets/wallpapers/win7.svg",
     "skin": {
       "chrome": "aero",
       "bar": "bottom",
@@ -288,7 +308,7 @@
     "hall": "microsoft",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/win8.jpg",
+    "wallpaper": "assets/wallpapers/win8.svg",
     "skin": {
       "chrome": "win8",
       "bar": "bottom",
@@ -308,7 +328,7 @@
     "hall": "microsoft",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/win81.jpg",
+    "wallpaper": "assets/wallpapers/win81.svg",
     "skin": {
       "chrome": "win8",
       "bar": "bottom",
@@ -328,7 +348,7 @@
     "hall": "microsoft",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/win10.jpg",
+    "wallpaper": "assets/wallpapers/win10.svg",
     "skin": {
       "chrome": "win10",
       "bar": "bottom",
@@ -348,7 +368,7 @@
     "hall": "microsoft",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/win11.jpg",
+    "wallpaper": "assets/wallpapers/win11.svg",
     "skin": {
       "chrome": "win11",
       "bar": "bottom",
@@ -368,7 +388,7 @@
     "hall": "microsoft",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/winphone7.jpg",
+    "wallpaper": "assets/wallpapers/winphone7.svg",
     "skin": {
       "chrome": "wp7",
       "bar": "phone",
@@ -388,7 +408,7 @@
     "hall": "microsoft",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/winphone.jpg",
+    "wallpaper": "assets/wallpapers/winphone.svg",
     "skin": {
       "chrome": "wp",
       "bar": "phone",

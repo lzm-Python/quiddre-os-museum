@@ -9,7 +9,7 @@
     "hall": "google",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/android15.jpg",
+    "wallpaper": "assets/wallpapers/android15.svg",
     "skin": {
       "chrome": "android-old",
       "bar": "phone",
@@ -29,7 +29,7 @@
     "hall": "google",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/android23.jpg",
+    "wallpaper": "assets/wallpapers/android23.svg",
     "skin": {
       "chrome": "android-old",
       "bar": "phone",
@@ -49,7 +49,7 @@
     "hall": "google",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/android30.jpg",
+    "wallpaper": "assets/wallpapers/android30.svg",
     "skin": {
       "chrome": "android-holo",
       "bar": "phone",
@@ -70,7 +70,7 @@
     "hall": "google",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/android44.jpg",
+    "wallpaper": "assets/wallpapers/android44.svg",
     "skin": {
       "chrome": "android-kk",
       "bar": "phone",
@@ -90,7 +90,7 @@
     "hall": "google",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/android50.jpg",
+    "wallpaper": "assets/wallpapers/android50.svg",
     "skin": {
       "chrome": "android-material",
       "bar": "phone",
@@ -111,7 +111,7 @@
     "hall": "google",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/android70.jpg",
+    "wallpaper": "assets/wallpapers/android70.svg",
     "skin": {
       "chrome": "android-material",
       "bar": "phone",
@@ -132,7 +132,7 @@
     "hall": "google",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/android10.jpg",
+    "wallpaper": "assets/wallpapers/android10.svg",
     "skin": {
       "chrome": "android10",
       "bar": "phone",
@@ -152,7 +152,7 @@
     "hall": "google",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/android12.jpg",
+    "wallpaper": "assets/wallpapers/android12.svg",
     "skin": {
       "chrome": "android-material",
       "bar": "phone",
@@ -173,7 +173,7 @@
     "hall": "google",
     "shell": "phone",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/android14.jpg",
+    "wallpaper": "assets/wallpapers/android14.svg",
     "skin": {
       "chrome": "android14",
       "bar": "phone",
@@ -194,7 +194,7 @@
     "hall": "google",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/chromeos.jpg",
+    "wallpaper": "assets/wallpapers/chromeos.svg",
     "skin": {
       "chrome": "chromeos",
       "bar": "shelf",

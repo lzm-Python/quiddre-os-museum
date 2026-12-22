@@ -9,7 +9,7 @@
     "hall": "nokia",
     "shell": "nokia",
     "screenType": "nokia",
-    "wallpaper": "assets/wallpapers/n3310.jpg",
+    "wallpaper": "assets/wallpapers/n3310.svg",
     "skin": {
       "chrome": "s40",
       "bar": "nokia",
@@ -29,7 +29,7 @@
     "hall": "nokia",
     "shell": "nokia",
     "screenType": "nokia",
-    "wallpaper": "assets/wallpapers/s40.jpg",
+    "wallpaper": "assets/wallpapers/s40.svg",
     "skin": {
       "chrome": "s40",
       "bar": "nokia",
@@ -49,7 +49,7 @@
     "hall": "nokia",
     "shell": "nokia",
     "screenType": "nokia",
-    "wallpaper": "assets/wallpapers/s60v2.jpg",
+    "wallpaper": "assets/wallpapers/s60v2.svg",
     "skin": {
       "chrome": "symbian",
       "bar": "nokia",
@@ -69,7 +69,7 @@
     "hall": "nokia",
     "shell": "nokia",
     "screenType": "nokia",
-    "wallpaper": "assets/wallpapers/s60.jpg",
+    "wallpaper": "assets/wallpapers/s60.svg",
     "skin": {
       "chrome": "symbian",
       "bar": "nokia",
@@ -89,7 +89,7 @@
     "hall": "nokia",
     "shell": "nokia",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/symbian3.jpg",
+    "wallpaper": "assets/wallpapers/symbian3.svg",
     "skin": {
       "chrome": "symbian3",
       "bar": "phone",
@@ -109,7 +109,7 @@
     "hall": "nokia",
     "shell": "nokia",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/belle.jpg",
+    "wallpaper": "assets/wallpapers/belle.svg",
     "skin": {
       "chrome": "symbian3",
       "bar": "phone",
@@ -129,7 +129,7 @@
     "hall": "nokia",
     "shell": "nokia",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/maemo5.jpg",
+    "wallpaper": "assets/wallpapers/maemo5.svg",
     "skin": {
       "chrome": "maemo",
       "bar": "phone",
@@ -149,7 +149,7 @@
     "hall": "nokia",
     "shell": "nokia",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/meego.jpg",
+    "wallpaper": "assets/wallpapers/meego.svg",
     "skin": {
       "chrome": "meego",
       "bar": "phone",
@@ -169,7 +169,7 @@
     "hall": "nokia",
     "shell": "nokia",
     "screenType": "phone",
-    "wallpaper": "assets/wallpapers/asha.jpg",
+    "wallpaper": "assets/wallpapers/asha.svg",
     "skin": {
       "chrome": "asha",
       "bar": "phone",

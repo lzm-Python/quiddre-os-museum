@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1552b8"/><stop offset="40%" stop-color="#3f86d8"/><stop offset="72%" stop-color="#9ecdee"/></linearGradient>
+<radialGradient id="sun" cx="74%" cy="56%" r="40%"><stop offset="0" stop-color="#fffbe0" stop-opacity="0.75"/><stop offset="100%" stop-color="#fffbe0" stop-opacity="0"/></radialGradient>
+<linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8d14a"/><stop offset="100%" stop-color="#4f8a22"/></linearGradient>
+<linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f9130"/><stop offset="100%" stop-color="#2d5a17"/></linearGradient>
+<filter id="cb" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="26"/></filter>
+<radialGradient id="vig" cx="50%" cy="45%" r="75%">
+<stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.30"/></radialGradient></defs>
+<rect width="1600" height="1000" fill="#000"/><rect width="1600" height="1000" fill="url(#sky)"/>
+<rect width="1600" height="1000" fill="url(#sun)"/><ellipse cx="330" cy="260" rx="230" ry="56" fill="#ffffff" opacity="0.30" filter="url(#cb)"/><ellipse cx="700" cy="200" rx="150" ry="40" fill="#ffffff" opacity="0.30" filter="url(#cb)"/><ellipse cx="1010" cy="300" rx="270" ry="62" fill="#ffffff" opacity="0.30" filter="url(#cb)"/><ellipse cx="1290" cy="230" rx="160" ry="38" fill="#ffffff" opacity="0.30" filter="url(#cb)"/>
+<path d="M0,672 C250,596 520,648 780,684 C1050,722 1330,650 1600,688 L1600,1000 L0,1000 Z" fill="url(#h1)"/>
+<path d="M0,806 C320,748 620,812 900,818 C1180,824 1420,782 1600,800 L1600,1000 L0,1000 Z" fill="url(#h2)"/>
+<path d="M0,684 C250,608 520,660 780,696" stroke="#e8f4c4" stroke-width="8" opacity="0.6" fill="none"/><rect width="1600" height="1000" fill="url(#vig)"/>
+</svg>

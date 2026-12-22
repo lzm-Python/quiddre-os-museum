@@ -9,7 +9,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/alto.jpg",
+    "wallpaper": "assets/wallpapers/alto.svg",
     "skin": {
       "chrome": "alto",
       "bar": "none",
@@ -30,7 +30,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "terminal",
-    "wallpaper": "assets/wallpapers/cpm.jpg",
+    "wallpaper": "assets/wallpapers/cpm.svg",
     "skin": {
       "chrome": "terminal",
       "bar": "none",
@@ -59,7 +59,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/amiga.jpg",
+    "wallpaper": "assets/wallpapers/amiga.svg",
     "skin": {
       "chrome": "amiga",
       "bar": "top",
@@ -79,7 +79,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/riscos.jpg",
+    "wallpaper": "assets/wallpapers/riscos.svg",
     "skin": {
       "chrome": "riscos",
       "bar": "bottom",
@@ -99,7 +99,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/os2v12.jpg",
+    "wallpaper": "assets/wallpapers/os2v12.svg",
     "skin": {
       "chrome": "wps",
       "bar": "bottom",
@@ -119,7 +119,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/os2.jpg",
+    "wallpaper": "assets/wallpapers/os2.svg",
     "skin": {
       "chrome": "wps",
       "bar": "bottom",
@@ -139,7 +139,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/nextstep.jpg",
+    "wallpaper": "assets/wallpapers/nextstep.svg",
     "skin": {
       "chrome": "next",
       "bar": "leftdock",
@@ -160,7 +160,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/openstep.jpg",
+    "wallpaper": "assets/wallpapers/openstep.svg",
     "skin": {
       "chrome": "next",
       "bar": "leftdock",
@@ -181,7 +181,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/beos.jpg",
+    "wallpaper": "assets/wallpapers/beos.svg",
     "skin": {
       "chrome": "beos",
       "bar": "top",
@@ -201,7 +201,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/haiku.jpg",
+    "wallpaper": "assets/wallpapers/haiku.svg",
     "skin": {
       "chrome": "beos",
       "bar": "top",
@@ -221,7 +221,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/irix.jpg",
+    "wallpaper": "assets/wallpapers/irix.svg",
     "skin": {
       "chrome": "irix",
       "bar": "bottom",
@@ -241,7 +241,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/solaris.jpg",
+    "wallpaper": "assets/wallpapers/solaris.svg",
     "skin": {
       "chrome": "cde",
       "bar": "bottom",
@@ -261,7 +261,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/qnx.jpg",
+    "wallpaper": "assets/wallpapers/qnx.svg",
     "skin": {
       "chrome": "photon",
       "bar": "bottom",
@@ -281,7 +281,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "terminal",
-    "wallpaper": "assets/wallpapers/minix.jpg",
+    "wallpaper": "assets/wallpapers/minix.svg",
     "skin": {
       "chrome": "terminal",
       "bar": "none",
@@ -311,7 +311,7 @@
     "hall": "vintage",
     "shell": "monitor",
     "screenType": "desktop",
-    "wallpaper": "assets/wallpapers/plan9.jpg",
+    "wallpaper": "assets/wallpapers/plan9.svg",
     "skin": {
       "chrome": "rio",
       "bar": "none",

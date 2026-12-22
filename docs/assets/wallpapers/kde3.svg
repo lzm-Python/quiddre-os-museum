@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><linearGradient id="aq" x1="0" y1="0" x2="0.2" y2="1">
+<stop offset="0" stop-color="#6da1cd"/><stop offset="55%" stop-color="#1f6fb2"/><stop offset="100%" stop-color="#0e3250"/></linearGradient>
+<filter id="sb" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="40"/></filter>
+<radialGradient id="vig" cx="50%" cy="45%" r="75%">
+<stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.30"/></radialGradient></defs>
+<rect width="1600" height="1000" fill="#000"/><rect width="1600" height="1000" fill="url(#aq)"/>
+<ellipse cx="760" cy="120" rx="620" ry="230" fill="#fff" opacity="0.35" filter="url(#sb)"/>
+<path d="M0,860 C300,780 560,930 860,880 C1160,830 1360,900 1600,850 L1600,1000 L0,1000 Z" fill="#144874" opacity="0.55"/><rect width="1600" height="1000" fill="url(#vig)"/>
+</svg>
