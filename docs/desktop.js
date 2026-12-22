@@ -55,6 +55,7 @@
   function labels(hall) { return HALL_LABELS[hall] || HALL_LABELS.microsoft; }
 
   function iconUrl(sys, key) { return BASE + 'assets/icons/' + sys.id + '/' + key + '.png'; }
+  function iconSvgUrl(sys, key) { return BASE + 'assets/icons/' + sys.id + '/' + key + '.svg'; }
   function logoUrl(sys) { return BASE + 'assets/logos/' + sys.vendorId + '.png'; }
 
   /* ---------------- 素材缺失的显式提示 ---------------- */
@@ -88,7 +89,13 @@
       box.appendChild(img);
       return box;
     }
+    let triedSvg = false;
     img.onerror = function () {
+      if (!triedSvg) {
+        triedSvg = true;
+        img.src = iconSvgUrl(sys, key);
+        return;
+      }
       box.classList.add('miss');
       box.title = '缺图：assets/icons/' + sys.id + '/' + key + '.png';
       if (size && size < 30) {

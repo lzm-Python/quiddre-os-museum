@@ -1,0 +1,10 @@
+系统：Mac OS 9.2（Apple，1999）
+需要以下图标，全部 256×256 透明 PNG：
+
+  computer.png
+  recyclebin.png
+  folder.png
+  browser.png
+  settings.png
+  notepad.png
+  calculator.png

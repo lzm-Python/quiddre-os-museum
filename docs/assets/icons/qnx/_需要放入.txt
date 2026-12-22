@@ -1,0 +1,10 @@
+系统：QNX 4 Photon（QNX Software，1998）
+需要以下图标，全部 256×256 透明 PNG：
+
+  computer.png
+  recyclebin.png
+  folder.png
+  browser.png
+  settings.png
+  notepad.png
+  calculator.png

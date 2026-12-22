@@ -1,0 +1,10 @@
+系统：deepin 15（Deepin，2016）
+需要以下图标，全部 256×256 透明 PNG：
+
+  computer.png
+  recyclebin.png
+  folder.png
+  browser.png
+  settings.png
+  notepad.png
+  calculator.png

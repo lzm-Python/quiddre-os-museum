@@ -1,0 +1,11 @@
+系统：Symbian S60 2nd Edition（Nokia，2004）
+需要以下图标，全部 256×256 透明 PNG：
+
+  phone.png
+  messages.png
+  camera.png
+  browser.png
+  store.png
+  settings.png
+  gallery.png
+  music.png
