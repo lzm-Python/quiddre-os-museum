@@ -6,9 +6,9 @@
         content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>世界操作系统全史博物馆</title>
-  <link rel="stylesheet" href="styles/base.css?v=20261222" />
-  <link rel="stylesheet" href="styles/shells.css?v=20261222" />
-  <link rel="stylesheet" href="styles/skins.css?v=20261222" />
+  <link rel="stylesheet" href="styles/base.css?v=20261225" />
+  <link rel="stylesheet" href="styles/shells.css?v=20261225" />
+  <link rel="stylesheet" href="styles/skins.css?v=20261225" />
 </head>
 <body class="booting">
 
@@ -18,10 +18,14 @@
         <div class="brand-logo logo-only" id="brandLogo"></div>
         <div class="brand-text">
           <h1>世界操作系统全史博物馆</h1>
-          <p class="brand-sub">1979 — 2024 · <span id="countText">46</span> 台机器 · 点开任意一台，它就会开机</p>
+          <p class="brand-sub"><span id="rangeText">1973 — 2024</span> · <span id="countText">46</span> 台机器 · 点开任意一台，它就会开机</p>
         </div>
       </div>
       <div class="head-right">
+        <div class="view-switch" id="viewSwitch">
+          <button class="vs-btn on" data-view="grid">网格</button>
+          <button class="vs-btn" data-view="timeline">时间轴</button>
+        </div>
         <div class="search-wrap">
           <input id="searchInput" type="text" placeholder="搜索系统、厂商、年份…" autocomplete="off" />
         </div>
@@ -29,6 +33,7 @@
     </header>
 
     <nav class="halls" id="hallNav"></nav>
+    <main class="timeline" id="timeline" hidden></main>
     <main class="grid" id="grid"></main>
     <div class="grid-empty" id="gridEmpty" hidden>
       <p>没有匹配的展品</p>
@@ -77,8 +82,8 @@
     </div>
   </div>
 
-  <script src="desktop.js?v=20261222"></script>
-  <script src="app.js?v=20261222"></script>
+  <script src="desktop.js?v=20261225"></script>
+  <script src="app.js?v=20261225"></script>
 <div id="quiddre-copyright" style="position:fixed;left:0;right:0;bottom:0;z-index:9999;padding:5px 10px 6px;background:rgba(12,12,14,.78);color:#e8e8ea;font:11px/1.55 -apple-system,'Segoe UI','Microsoft YaHei',sans-serif;text-align:center;letter-spacing:.2px;pointer-events:none;">
 © 2026 Quiddre (LZM). All Rights Reserved.<br>本软件为 Quiddre 生态系统的一部分，遵循开源协议，30年不闭源。
 </div>

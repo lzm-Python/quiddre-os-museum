@@ -25,6 +25,7 @@
   let keyword = '';
   let currentSystem = null;
   let currentDesk = null;
+  let view = 'grid';
 
   const $ = function (id) { return document.getElementById(id); };
 
@@ -67,7 +68,7 @@
       b.addEventListener('click', function () {
         currentHall = h.id;
         buildHallNav();
-        buildGrid();
+        refreshList();
       });
       nav.appendChild(b);
     });
@@ -147,6 +148,152 @@
       card.addEventListener('click', function () { enter(sys); });
       grid.appendChild(card);
     });
+  }
+
+  /* ---------------- 时间轴 ---------------- */
+
+  const ERAS = [
+    { from: 1969, to: 1984, label: '命令行与图形萌芽' },
+    { from: 1985, to: 1994, label: '图形界面成型' },
+    { from: 1995, to: 2004, label: '互联网与多媒体' },
+    { from: 2005, to: 2014, label: '移动与触屏' },
+    { from: 2015, to: 2030, label: '扁平与生态' }
+  ];
+
+  function buildTimeline() {
+    const host = $('timeline');
+    host.innerHTML = '';
+
+    const list = SYSTEMS.filter(match);
+    if (!list.length) {
+      const none = document.createElement('div');
+      none.className = 'tl-none';
+      none.textContent = '没有匹配的展品';
+      host.appendChild(none);
+      return;
+    }
+
+    const allYears = SYSTEMS.map(function (s) { return Number(s.year); });
+    const min = Math.min.apply(null, allYears);
+    const max = Math.max.apply(null, allYears);
+    const COL = 92;
+
+    const scroll = document.createElement('div');
+    scroll.className = 'tl-scroll';
+
+    const inner = document.createElement('div');
+    inner.className = 'tl-inner';
+    inner.style.width = ((max - min + 1) * COL) + 'px';
+
+    const head = document.createElement('div');
+    head.className = 'tl-head';
+
+    const eras = document.createElement('div');
+    eras.className = 'tl-eras';
+    ERAS.forEach(function (e) {
+      const a = Math.max(e.from, min);
+      const b = Math.min(e.to, max);
+      if (b < a) return;
+      const el = document.createElement('div');
+      el.className = 'tl-era';
+      el.style.left = ((a - min) * COL) + 'px';
+      el.style.width = ((b - a + 1) * COL) + 'px';
+      el.textContent = e.label;
+      eras.appendChild(el);
+    });
+
+    const axis = document.createElement('div');
+    axis.className = 'tl-axis';
+    for (let y = min; y <= max; y += 1) {
+      const t = document.createElement('div');
+      t.className = 'tl-tick' + (y % 5 === 0 ? ' major' : '');
+      t.style.width = COL + 'px';
+      t.textContent = y;
+      axis.appendChild(t);
+    }
+
+    head.appendChild(eras);
+    head.appendChild(axis);
+
+    const body = document.createElement('div');
+    body.className = 'tl-body';
+
+    for (let y = min; y <= max; y += 1) {
+      const col = document.createElement('div');
+      col.className = 'tl-col';
+      col.style.width = COL + 'px';
+
+      const eraIdx = ERAS.findIndex(function (e) { return y >= e.from && y <= e.to; });
+      if (eraIdx % 2 === 1) col.classList.add('tl-shade');
+
+      const items = list.filter(function (s) { return Number(s.year) === y; })
+        .sort(function (a, b) { return a.name.localeCompare(b.name); });
+
+      if (!items.length) {
+        const dash = document.createElement('div');
+        dash.className = 'tl-dash';
+        col.appendChild(dash);
+      }
+
+      items.forEach(function (sys) {
+        const item = document.createElement('div');
+        item.className = 'tl-item';
+        item.title = sys.name + ' ' + sys.version + ' · ' + sys.vendor + ' · ' + sys.year;
+
+        const shot = document.createElement('div');
+        shot.className = 'tl-shot';
+        const probe = new Image();
+        probe.onload = function () { shot.style.backgroundImage = 'url("' + BASE + sys.wallpaper + '")'; };
+        probe.onerror = function () { shot.classList.add('is-missing'); };
+        probe.src = BASE + sys.wallpaper;
+
+        const nm = document.createElement('div');
+        nm.className = 'tl-name';
+        nm.textContent = sys.name;
+
+        const vr = document.createElement('div');
+        vr.className = 'tl-ver';
+        vr.textContent = sys.version;
+
+        item.appendChild(shot);
+        item.appendChild(nm);
+        item.appendChild(vr);
+        item.addEventListener('click', function () { enter(sys); });
+        col.appendChild(item);
+      });
+
+      body.appendChild(col);
+    }
+
+    inner.appendChild(head);
+    inner.appendChild(body);
+    scroll.appendChild(inner);
+    host.appendChild(scroll);
+
+    const tip = document.createElement('div');
+    tip.className = 'tl-tip';
+    tip.textContent = '← → 方向键或横向滚动切换年代';
+    host.appendChild(tip);
+
+    scroll.scrollLeft = Math.max(0, (1995 - min) * COL);
+  }
+
+  function setView(v) {
+    view = v;
+    $('timeline').hidden = v !== 'timeline';
+    $('grid').hidden = v !== 'grid';
+    $('crashHall').hidden = v === 'timeline';
+    if (v === 'timeline') $('gridEmpty').hidden = true;
+    document.querySelectorAll('.vs-btn').forEach(function (b) {
+      b.classList.toggle('on', b.dataset.view === v);
+    });
+    if (v === 'timeline') buildTimeline();
+    else buildGrid();
+  }
+
+  function refreshList() {
+    if (view === 'timeline') buildTimeline();
+    else buildGrid();
   }
 
   /* ---------------- 故障馆 ---------------- */
@@ -395,7 +542,13 @@
       if (e.key === 'Escape') backToLobby();
       return;
     }
-    if (!currentDesk) return;
+    if (!currentDesk) {
+      if (view === 'timeline' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
+        const sc = document.querySelector('.tl-scroll');
+        if (sc) sc.scrollLeft += (e.key === 'ArrowRight' ? 1 : -1) * 368;
+      }
+      return;
+    }
     if (e.key === 'Escape') { backToLobby(); return; }
     if (currentDesk._termKey) currentDesk._termKey(e);
     else if (currentDesk._nokiaKey) currentDesk._nokiaKey(e);
@@ -423,6 +576,8 @@
     if (isDesktop) document.body.classList.add('is-desktop');
 
     $('countText').textContent = SYSTEMS.length;
+    const yrs = SYSTEMS.map(function (s) { return Number(s.year); });
+    $('rangeText').textContent = Math.min.apply(null, yrs) + ' — ' + Math.max.apply(null, yrs);
 
     if (isDesktop) {
       const bl = $('brandLogo');
@@ -436,8 +591,15 @@
 
     $('searchInput').addEventListener('input', function (e) {
       keyword = e.target.value.trim();
-      buildGrid();
+      refreshList();
     });
+
+    document.querySelectorAll('.vs-btn').forEach(function (b) {
+      b.addEventListener('click', function () { setView(b.dataset.view); });
+    });
+
+    const qv = new URLSearchParams(location.search).get('view');
+    if (qv === 'timeline') setView('timeline');
 
     $('btnBack').addEventListener('click', backToLobby);
     $('btnNote').addEventListener('click', function () {
